@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem psychologické novely Spalovač mrtvol a kdo ji o rok později proslavil filmem?"
+    options: ["Jaroslav Havlíček — režisér Otakar Vávra", "Ladislav Fuks (1967) — režisér Juraj Herz (1968) s Rudolfem Hrušínským", "Arnošt Lustig — režisér Jiří Menzel", "Václav Havel — režisér Miloš Forman"]
+    answer: 1
+    explanation: "Novela Ladislava Fukse vyšla v roce 1967 a hned roku 1968 podle ní Juraj Herz natočil kultovní film s Rudolfem Hrušínským v hlavní roli."
+  - q: "Jaký je literární žánr Spalovače mrtvol?"
+    options: ["Psychologická novela — hororová groteska s prvky černého humoru", "Satirická veselohra o pěti dějstvích", "Veršovaná balada", "Sci-fi dystopie"]
+    answer: 0
+    explanation: "Spalovač mrtvol spojuje psychologickou studii morálního rozkladu jedince s hororovou groteskou a mrazivým černým humorem."
+  - q: "Kde a kdy se děj novely odehrává?"
+    options: ["V Československu během normalizace v 70. letech", "V Praze na konci 30. let 20. století (období Mnichovské dohody a nástupu nacismu)", "Na severočeském maloměstě na přelomu 19. a 20. století", "V Paříži roku 1918"]
+    answer: 1
+    explanation: "Příběh je zasazen do Prahy konce 30. let (krematorium, Kopfrkinglův byt, zoo, panoptikum) v době sílícího nacismu."
+  - q: "Kdo zafunguje jako hlavní spouštěč Kopfrkinglovy proměny v nacistického fanatika?"
+    options: ["Jeho manželka Marie", "Jeho známý z 1. světové války a přesvědčený nacista Willi Reinke", "Ředitel krematoria", "Jeho syn Milivoj"]
+    answer: 1
+    explanation: "Fanatický nacista Willi Reinke probudí v Kopfrkinglovi pocit německé nadřazenosti a přivede ho k udávání i vstupu do strany."
+  - q: "Jakou zvrácenou filozofií si Karel Kopfrkingl ospravedlňuje vraždy vlastní rodiny?"
+    options: ["Myšlenkou nadčlověka z ruské filozofie", "Vypůjčenou myšlenkou ze žluté knihy o Tibetu, že smrtí a zpopelněním ‚spasí‘ a vysvobodí duše od utrpení", "Snahou získat rodinné dědictví", "Přímým rozkazem z Berlína"]
+    answer: 1
+    explanation: "Kopfrkingl si pokřiví myšlenky ze žluté knihy o Tibetu a věří, že zabitím své napůl židovské ženy a jemného syna je vlastně ‚očisťuje‘ a zachraňuje."
+  - q: "Kdo z Kopfrkinglovy rodiny unikne jeho vražednému šílenství?"
+    options: ["Manželka Marie (Lakmé)", "Syn Milivoj (Mili)", "Starší a odvážnější dcera Zina", "Nikdo nepřežije"]
+    answer: 2
+    explanation: "Kopfrkingl oběsí manželku Marii v koupelně a v krematoriu zabije syna Miliho železnou tyčí, ale dcera Zina jeho pokusu o vraždu uteče."
+  - q: "Jaký zlověstný refrén a jaký kontrast vytvářejí v novele mrazivou atmosféru?"
+    options: ["Věta o vůni lyzolu a chlapci chvějícím se ‚jak jehně‘, v kontrastu s Kopfrkinglovým zdvořilým, laskavým tónem", "Opakované slovo ‚Nevermore‘", "Hovorový humor o pivu a paradoxech", "Moravské nářečí při přípravě kávy"]
+    answer: 0
+    explanation: "Nejděsivějším rysem díla je kontrast mezi Kopfrkinglovým uhlazeným, sladkým projevem a chladnou technickou realitou krematoria i vražd."
+  - q: "Jaký je závěr novely Spalovač mrtvol?"
+    options: ["Kopfrkingl se přizná policii", "Zcela šílený Kopfrkingl dostává nabídku podílet se na stavbě obrovských pecí ve vyhlazovacích táborech a v blouznění se považuje za spasitele", "Kopfrkingl odjede do Tibetu", "Willi Reinke nechá Kopfrkingla zatknout"]
+    answer: 1
+    explanation: "V závěru už úplně vyšinutý Kopfrkingl přijímá nabídku budovat masové spalovny v koncentračních táborech v bludu, že tím spasí lidstvo."
+  - q: "Jakou kompozici má Spalovač mrtvol?"
+    options: ["Chronologická kompozice rozdělená do 16 kapitol s postupnou gradací k šílenství", "Cyklická kompozice bez kapitol", "Pět dramatických jednání", "Tři básnické části a poznámka pod čarou"]
+    answer: 0
+    explanation: "Novela je rozčleněna chronologicky do 16 kapitol, v nichž napětí postupně graduje od zdánlivě spořádaného rodinného života k úplné zkáze."

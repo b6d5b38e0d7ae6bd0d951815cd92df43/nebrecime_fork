@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo napsal báseň Havran a za průkopníka jakého směru je považován?"
+    options: ["Allen Ginsberg — beatnická generace", "Edgar Allan Poe — gotická (temně romantická) literatura", "Karel Jaromír Erben — český romantismus", "Douglas Adams — absurdní sci-fi"]
+    answer: 1
+    explanation: "Americký básník a prozaik Edgar Allan Poe (1809–1849) je průkopníkem gotické literatury, mistrně pracujícím s atmosférou temnoty, smrti a mystiky."
+  - q: "Nad ztrátou koho truchlí vypravěč v básni Havran?"
+    options: ["Své sestry Agnes", "Své milované Lenory", "Své matky Marie", "Své snoubenky Lucie"]
+    answer: 1
+    explanation: "Vypravěč sedí o půlnoci sám v pokoji a propadá hlubokému smutku nad smrtí své milované Lenory, která symbolizuje ztracený ideál."
+  - q: "Jakou jedinou odpověď opakuje havran na všechny vypravěčovy otázky?"
+    options: ["‚Navždy‘ (Forever)", "‚Nikdy více‘ (Nevermore)", "‚Zapomeň‘ (Forget)", "‚Osud‘ (Fate)"]
+    answer: 1
+    explanation: "Refrén ‚Nikdy více‘ (v originále ‚Nevermore‘) působí jako nemilosrdná mantra, která prohlubuje vypravěčovu beznaděj."
+  - q: "Kam se tajemný havran usadí poté, co vlétne do pokoje?"
+    options: ["Na okraj psacího stolu", "Na okenní parapet", "Na bustu bohyně Pallas Athény nad dveřmi", "Na lustr uprostřed místnosti"]
+    answer: 2
+    explanation: "Havran se usadí na bílou bustu bohyně moudrosti Pallas nad dveřmi a až do konce básně z ní neodletí."
+  - q: "Co havran v básni symbolizuje?"
+    options: ["Naději na nový začátek a smíření", "Neodvratnou smrt, temnotu a věčný smutek", "Lidskou chamtivost a moc peněz", "Vědecký pokrok a rozum"]
+    answer: 1
+    explanation: "Havran je temným symbolem neodvratného osudu, přítomnosti smrti a nekončící melancholie, před níž nelze uniknout."
+  - q: "Kdy a kde se báseň Havran odehrává?"
+    options: ["Za slunného letního rána na venkovské louce", "O půlnoční hodině v osamělém pokoji", "V rušné londýnské krčmě", "Na palubě lodi uprostřed oceánu"]
+    answer: 1
+    explanation: "Temná půlnoční atmosféra osamělého pokoje podtrhuje gotický ráz básně a psychický stav truchlícího vypravěče."
+  - q: "V jaké formě vypravěče je báseň Havran napsána?"
+    options: ["V první osobě (ich-forma)", "Ve třetí osobě (er-forma)", "V dramatické formě bez vypravěče", "V du-formě"]
+    answer: 0
+    explanation: "Vyprávění v první osobě (ich-formě) umožňuje čtenáři přímo prožívat gradující úzkost a zoufalství lyrického mluvčího."
+  - q: "Které jazykové a zvukové prostředky vytvářejí v Havranovi hypnotický efekt?"
+    options: ["Vězeňský slang a technická terminologie", "Refrén, opakování, zvukomalba a pravidelný rytmus", "Moravské nářečí a úsečné dialogy", "Umělý slang složený z ruštiny a angličtiny"]
+    answer: 1
+    explanation: "Poe vědomě využívá pravidelný rytmus, zvukomalebná slova a opakovaný refrén ‚Nevermore‘ k vyvolání tísnivé, až hypnotické atmosféry."
+  - q: "Které další slavné povídky patří k tvorbě Edgara Allana Poea?"
+    options: ["Zánik domu Usherů, Černý kocour, Pád do Maelströmu", "Hrozny hněvu, Na plechárně", "Proces, Zámek, Amerika", "Sbohem, armádo, Komu zvoní hrana"]
+    answer: 0
+    explanation: "Zánik domu Usherů, Černý kocour a Pád do Maelströmu patří mezi Poeovy nejslavnější gotické a hororové povídky."

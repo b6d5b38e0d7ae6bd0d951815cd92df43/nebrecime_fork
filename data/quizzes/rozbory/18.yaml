@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem novely Stařec a moře a ke které literární generaci patřil?"
+    options: ["John Steinbeck — beatnická generace", "Ernest Hemingway — ztracená generace (Nobelova cena 1954, Pulitzerova cena 1953)", "Ray Bradbury — generace sci-fi", "Stephen King — současný horor"]
+    answer: 1
+    explanation: "Ernest Hemingway byl hlavním představitelem ‚ztracené generace‘; za novelu Stařec a moře získal roku 1953 Pulitzerovu cenu a o rok později Nobelovu cenu za literaturu."
+  - q: "Kolik dní před začátkem osudové výpravy byl kubánský rybář Santiago bez úlovku?"
+    options: ["14 dní", "40 dní", "84 dní", "100 dní"]
+    answer: 2
+    explanation: "Stárnoucího rybáře Santiaga opouští štěstí celých 84 dní, přesto nepodléhá porážce a vydává se daleko do Mexického zálivu."
+  - q: "Jakou myšlenku nejlépe vystihuje slavné poselství novely Stařec a moře?"
+    options: ["Peníze kazí lidský charakter", "Člověk může být zničen, ale ne poražen", "Osudu nelze nijak uniknout", "Společnost vždy ničí jedince"]
+    answer: 1
+    explanation: "Hlavní myšlenkou novely je lidská odvaha, vytrvalost a důstojnost — i když Santiago přijde o maso úlovku, morálně zůstává neporažen."
+  - q: "Jak dlouho trvá Santiagův vyčerpávající souboj s obrovským marlínem (mečounem)?"
+    options: ["Jednu noc", "Tři dny", "Dva týdny", "Několik hodin"]
+    answer: 1
+    explanation: "Následuje třídenní epický boj na otevřeném moři, během něhož marlín táhne loďku do hlubin a Santiago bojuje s bolestí i únavou."
+  - q: "Co se stane s marlínem na zpáteční cestě do přístavu?"
+    options: ["Přetrhne provaz a uplave", "Krev přiláká žraloky, kteří rybu přes Santiagův statečný boj sežerou až na holou kostru", "Santiago ho dobrovolně pustí na svobodu", "Loďku potopí bouře"]
+    answer: 1
+    explanation: "Přestože Santiago žraloky ze všech sil odráží, přichází o úlovek a do přístavu dovleče jen obří kostru marlína."
+  - q: "Kdo je chlapec Manolin a co jeho postava v novele představuje?"
+    options: ["Santiagův syn, který se za něj stydí", "Mladý chlapec, který se o Santiaga s úctou stará — symbol přátelství, věrnosti a mezigenerační úcty", "Bohatý kupec s rybami", "Konkurenční rybář z vesnice"]
+    answer: 1
+    explanation: "Manolin dříve se Santiagem rybařil a i přes zákaz rodičů mu zůstává věrný, pečuje o něj a v závěru mu slibuje, že spolu opět vyplují."
+  - q: "Co symbolizují lvi na africkém pobřeží, o kterých se Santiagovi opakovaně zdá?"
+    options: ["Hrozbu žraloků a smrti", "Mládí, sílu a důstojnost", "Touhu po bohatství", "Strach z bouře"]
+    answer: 1
+    explanation: "Sny o lvech na pláži symbolizují Santiagovu dávnou sílu, mládí, svobodu a nezlomnou důstojnost."
+  - q: "Jaký jazykový styl je typický pro Ernesta Hemingwaye v novele Stařec a moře?"
+    options: ["Minimalistický, jednoduchý styl s krátkými přímými větami, symbolismem a personifikací moře", "Složitá barokní souvětí plná archaismů", "Absurdní humor a parodie", "Vězeňský slang a naturalismus"]
+    answer: 0
+    explanation: "Hemingwayův úsporný styl (tzv. metoda ledovce) s krátkými větami a personifikací moře jako ženy vytváří silný a emotivní účinek."
+  - q: "Které další slavné romány napsal Ernest Hemingway?"
+    options: ["Sbohem, armádo, Komu zvoní hrana, Zelené pahorky africké", "Hrozny hněvu, O myších a lidech", "451 stupňů Fahrenheita, Marťanská kronika", "Proces, Zámek"]
+    answer: 0
+    explanation: "Sbohem, armádo (inspirované 1. světovou válkou na italské frontě) a Komu zvoní hrana patří k Hemingwayovým nejslavnějším románům."

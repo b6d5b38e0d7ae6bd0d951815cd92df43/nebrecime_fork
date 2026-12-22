@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem jednoaktovky Audience a co ho k ní přímo inspirovalo?"
+    options: ["Pavel Kohout — práce v tiskárně", "Václav Havel — práce pomocného dělníka v trutnovském pivovaru", "Ladislav Fuks — práce v Národní galerii", "Karel Čapek — zkušenost z redakce Lidových novin"]
+    answer: 1
+    explanation: "Václav Havel pracoval v roce 1974 jako pomocný dělník v trutnovském pivovaru a tuto zkušenost přímo promítl do hry Audience (1975)."
+  - q: "Do jakého literárního žánru a směru Audience patří?"
+    options: ["Realistická venkovská tragédie", "Absurdní drama (jednoaktovka)", "Psychologická novela", "Klasicistní charakterová komedie"]
+    answer: 1
+    explanation: "Audience je absurdní jednoaktovka se satirickými a autobiografickými prvky, typická vyprázdněnou komunikací a pocitem bezmoci."
+  - q: "Jakou kompozici má hra Audience?"
+    options: ["Rámcovou s epilogem", "Retrospektivní v pěti dějstvích", "Cyklickou — konec se vrací přesně na začátek", "Zrcadlovou ve 13 částech"]
+    answer: 2
+    explanation: "Hra má cyklickou kompozici: Vaněk odejde, pak se vrátí, znovu zaklepe a scéna začne úplně stejně jako na začátku — podtrhuje to bezvýchodnost normalizace."
+  - q: "Jak se jmenuje hlavní postava, do níž Václav Havel promítl sám sebe?"
+    options: ["Karel Kopfrkingl", "Ferdinand Vaněk", "Antonín Důra", "Josef K."]
+    answer: 1
+    explanation: "Ferdinand Vaněk je zakázaný spisovatel a Havlovo alter ego; Audience je první z tzv. ‚vaňkovek‘."
+  - q: "Jaký absurdní návrh předloží Sládek Vaňkovi výměnou za teplé místo ve skladu?"
+    options: ["Aby přestal pít pivo v pracovní době", "Aby si psal udání pro StB sám na sebe", "Aby napsal oslavnou hru o pivovaru", "Aby podepsal přihlášku do komunistické strany"]
+    answer: 1
+    explanation: "StB po Sládkovi chce pravidelná hlášení o Vaňkovi, ale Sládek neví, co psát — proto Vaňkovi nabídne sklad pod podmínkou, že si hlášení bude psát sám na sebe."
+  - q: "Kterou známou českou herečku by Sládek chtěl, aby Vaněk přivedl do pivovaru?"
+    options: ["Jiřinu Bohdalovou", "Libuši Šafránkovou", "Ivu Janžurovou", "Hanu Maciuchovou"]
+    answer: 0
+    explanation: "Sládek Vaňkovi závidí jeho známé z uměleckého světa a opakovaně po něm chce, aby do pivovaru přivedl herečku Jiřinu Bohdalovou."
+  - q: "Jakým jazykovým kontrastem se liší projev Vaňka a Sládka?"
+    options: ["Vaněk mluví nářečím a Sládek knižně", "Vaněk mluví spisovně a vyká, Sládek používá obecnou češtinu a tyká", "Oba mluví výhradně spisovně", "Vaněk používá slang a Sládek odbornou terminologii"]
+    answer: 1
+    explanation: "Jazyk postav vytváří ostrý kontrast: Vaněk zůstává slušný, spisovný a vyká (‚Pane sládku‘), zatímco Sládek mluví obecnou češtinou až vulgárně a tyká mu."
+  - q: "Která opakující se Sládkova hláška podtrhuje absurditu rozhovoru?"
+    options: ["‚Nikdy více.‘", "‚Ale stejně: jsou to paradoxy, co?‘", "‚Člověk může být zničen, ale ne poražen.‘", "‚Zloději, zloději, vrahové!‘"]
+    answer: 1
+    explanation: "Opakovaná fráze ‚To jsou paradoxy, co?‘ je typickým prvkem absurdního dramatu — ukazuje vyprázdněnost řeči točící se v kruhu."
+  - q: "Jaká forma vypravěče se uplatňuje v Audienci?"
+    options: ["Ich-forma z pohledu Vaňka", "Vševědoucí vypravěč v er-formě", "Drama nemá vypravěče — děj zprostředkovávají dialogy a scénické poznámky", "Střídání ich-formy a er-formy"]
+    answer: 2
+    explanation: "Protože je Audience divadelní hra (drama), nemá klasického vypravěče; děj posouvají repliky dvou postav a scénické poznámky."

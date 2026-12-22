@@ -1,8 +1,8 @@
-{{ $sectionQuizzes := index site.Data.quizzes .Section }}
+{{ $sectionQuizzes := index hugo.Data.quizzes .Section }}
 {{ $quiz := index $sectionQuizzes .File.ContentBaseName }}
 {{ with $quiz }}
 {{ $total := len .questions }}
-<div class="quiz" id="quiz-root" data-quiz-id="{{ $.File.ContentBaseName }}">
+<div class="quiz" id="quiz-root" data-quiz-id="{{ $.Section }}_{{ $.File.ContentBaseName }}">
 	<div class="quiz-header">
 		<div class="quiz-header-left">
 			<h2 class="quiz-title">Kvíz</h2>

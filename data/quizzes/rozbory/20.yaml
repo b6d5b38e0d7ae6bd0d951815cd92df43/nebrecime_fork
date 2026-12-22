@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem románu Zelená míle a jaký žánr dílo kombinuje?"
+    options: ["John Steinbeck — sociální tragédie", "Stephen King — magický realismus s prvky vězeňského dramatu a thrilleru", "Ray Bradbury — dystopická sci-fi", "Anthony Burgess — sociální satira"]
+    answer: 1
+    explanation: "Stephen King v Zelené míli propojuje vězeňské drama a thriller s magickým realismem (nadpřirozené léčitelské schopnosti Johna Coffeyho)."
+  - q: "Kde a v jakém roce se odehrává hlavní dějová linie románu?"
+    options: ["V roce 1932 ve věznici Cold Mountain v americkém státě Louisiana", "V roce 1956 v psychiatrické léčebně v New Yorku", "V roce 1918 ve Francii", "V roce 1865 v Petrohradu"]
+    answer: 0
+    explanation: "Děj je zasazen do roku 1932 do bloku E (cely smrti) ve věznici Cold Mountain v Louisianě a je rámován vzpomínkami starého Paula."
+  - q: "Proč se chodbě vedoucí k elektrickému křeslu říká ‚Zelená míle‘?"
+    options: ["Podle zelených uniforem dozorců", "Podle barvy zeleného linolea na podlaze chodby", "Podle příjmení ředitele věznice", "Protože kolem ní roste hustý les"]
+    answer: 1
+    explanation: "Chodba bloku E dostala přezdívku ‚Zelená míle‘ podle barvy linolea a symbolizuje poslední cestu odsouzence na smrt."
+  - q: "Kdo je vypravěčem příběhu a jakou kompoziční metodu autor používá?"
+    options: ["John Coffey v er-formě", "Dozorce Paul Edgecombe v ich-formě jako retrospektivní vzpomínku ze stáří v domově důchodců", "Sadistický dozorce Percy Wetmore", "Vševědoucí vypravěč bez osobního pohledu"]
+    answer: 1
+    explanation: "Příběh je rámován retrospektivním vyprávěním starého Paula Edgecomba v ich-formě, který vzpomíná na události roku 1932."
+  - q: "Jaký mimořádný dar má neprávem odsouzený John Coffey?"
+    options: ["Dokáže číst budoucnost z karet", "Má nadpřirozenou léčitelskou schopnost — vyléčí Paulovu nemoc i vzkřísí myš pana Jinglese", "Umí se stát neviditelným", "Ovládá mysl ostatních vězňů"]
+    answer: 1
+    explanation: "John Coffey je ztělesněním čistého dobra: zbaví Paula bolestivé infekce a přivede zpět k životu zabitou myš pana Jinglese."
+  - q: "Co symbolizuje malá myš pan Jingles v temném prostředí cely smrti?"
+    options: ["Špínu a bídu věznice", "Jiskřičku života, lidskosti a naděje uprostřed temného prostředí", "Zradu mezi dozorci", "Násilí vězeňského systému"]
+    answer: 1
+    explanation: "Pan Jingles přináší do ponuré cely smrti radost a symbolizuje život i jiskřičku naděje."
+  - q: "Jakou postavu a jaké vlastnosti představuje dozorce Percy Wetmore?"
+    options: ["Spravedlivého ředitele věznice", "Mladého, zbabělého a sadistického dozorce s protekcí — ztělesnění skutečného lidského zla a krutosti", "Nejlepšího přítele Johna Coffeyho", "Advokáta bojujícího za Coffeyho osvobození"]
+    answer: 1
+    explanation: "Percy Wetmore se vyžívá v utrpení vězňů a jeho zlomyslnost způsobí jednu z nejděsivějších poprav v dějinách věznice."
+  - q: "Proč si John Coffey v závěru vlastně přeje zemřít a nebrání se popravě?"
+    options: ["Protože se přiznal ke spáchání vraždy", "Protože je hluboce vyčerpán bolestí a krutostí světa, kterou neustále cítí kolem sebe", "Protože chce uchránit Percyho", "Protože mu slíbili lepší život v jiné věznici"]
+    answer: 1
+    explanation: "Coffey vnímá utrpení a zlobu lidí kolem sebe ‚jako střepy v hlavě‘; smrt je pro něj vykoupením z bolesti světa."
+  - q: "Jaký trvalý ‚dar i trest‘ zůstal Paulu Edgecombovi po doteku Johna Coffeyho?"
+    options: ["Ztratil schopnost mluvit", "Nepřirozeně dlouhý život, v němž musí přežít všechny své blízké a nést tíhu tajemství", "Získal obrovské bohatství", "Zcela zapomněl na události roku 1932"]
+    answer: 1
+    explanation: "Díky Coffeyho doteku žije Paul (stejně jako myš pan Jingles) nepřirozeně dlouho a svou dlouhověkost vnímá jako trest za to, že nedokázal nevinného Coffeyho zachránit."

@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem dramatu Bílá nemoc a na jakou historickou hrozbu v něm reagoval?"
+    options: ["Viktor Dyk — první světová válka", "Karel Čapek — nástup fašismu ve 30. letech 20. století", "Ladislav Fuks — poválečná totalita", "Václav Havel — normalizace v 70. letech"]
+    answer: 1
+    explanation: "Karel Čapek napsal Bílou nemoc ve 30. letech jako naléhavé humanistické varování před nástupem fašismu, diktaturou a hrozbou války."
+  - q: "Do jakého žánru se Bílá nemoc řadí?"
+    options: ["Protiválečné a sociální drama", "Absurdní jednoaktovka", "Psychologický román", "Lyricko-epická balada"]
+    answer: 0
+    explanation: "Bílá nemoc je protiválečné a sociální drama, které staví proti sobě morální zásady jedince a válečný fanatismus masy."
+  - q: "Koho smrtelná ‚bílá nemoc‘ (Čengova nemoc) ve hře napadá?"
+    options: ["Pouze děti a mladistvé", "Výhradně vojáky na frontě", "Pouze lidi starší 45 let", "Jen obyvatele chudinských čtvrtí"]
+    answer: 2
+    explanation: "Záhadná bílá nemoc postihuje lidi starší 45 let, tedy právě generaci mocných politiků, generálů a průmyslníků, kteří rozhodují o válce."
+  - q: "Jakou podmínku si klade doktor Galén pro vydání svého léku bohatým a mocným?"
+    options: ["Vysokou finanční odměnu pro chudinskou nemocnici", "Okamžité zastavení zbrojení a uzavření věčného míru", "Jmenování ministrem zdravotnictví", "Zavření všech továren v zemi"]
+    answer: 1
+    explanation: "Dr. Galén léčí chudé, ale mocným a bohatým lék odmítá vydat, dokud nezastaví přípravy na válku a nezaručí mír."
+  - q: "Jakou přezdívku má doktor Galén?"
+    options: ["Doktor Smrt", "Doktor Dětina", "Doktor Mír", "Doktor Bílý"]
+    answer: 1
+    explanation: "Skromný a naivní, avšak ve svém přesvědčení neústupný lékař Galén má přezdívku ‚Doktor Dětina‘."
+  - q: "Jaký osud potká barona Krüga poté, co sám onemocní bílou nemocí?"
+    options: ["Uzdraví se díky Galénovu léku", "Uprchne do zahraničí", "Snaží se Galéna uplatit, a když neuspěje, spáchá sebevraždu", "Zemře při bombardování zbrojovky"]
+    answer: 2
+    explanation: "Majitel zbrojovek baron Krüg se pokusí Galéna uplatit, ale Galén ze svých zásad neustoupí, a Krüg nakonec spáchá sebevraždu."
+  - q: "Jak tragicky končí celá hra?"
+    options: ["Maršál odmítne mír a nechá Galéna popravit", "Lék přestane fungovat", "Maršál nakonec přistoupí na mír, ale Galéna ušlape zfanatizovaný dav a lék rozdupe", "Všichni obyvatelé města zemřou na epidemii"]
+    answer: 2
+    explanation: "Když Maršál sám onemocní, ze strachu souhlasí s mírem, ale zfanatizovaný dav skandující pro válku Galéna před palácem ubije a rozdupe lahvičky s lékem."
+  - q: "Proč mají některé postavy ve hře jen obecná označení (Otec, Matka, Syn)?"
+    options: ["Autor jejich jména zapomněl uvést", "Zdůrazňuje to obecnou, nadčasovou platnost příběhu", "Jde o tajné agenty diktatury", "Postavy se ve hře vůbec nevyskytují"]
+    answer: 1
+    explanation: "Neosobní pojmenování postav (Otec, Matka, Syn) podtrhuje, že manipulace davem a strach z války se týkají každé obyčejné rodiny."
+  - q: "Která z následujících děl rovněž napsal Karel Čapek?"
+    options: ["R.U.R., Válka s Mloky, Krakatit", "Krysař, Zmoudření dona Quijota", "Petrolejové lampy, Neviditelný", "Spalovač mrtvol, Pan Theodor Mundstock"]
+    answer: 0
+    explanation: "R.U.R., Válka s Mloky, Krakatit a Matka patří mezi nejznámější díla Karla Čapka."

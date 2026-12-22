@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo napsal venkovskou tragédii Maryša a kdy měla premiéru?"
+    options: ["Karel Jaromír Erben — 1853", "Bratři Alois a Vilém Mrštíkové — 9. května 1894 v Národním divadle", "Gabriela Preissová — 1890", "Viktor Dyk — 1915"]
+    answer: 1
+    explanation: "Maryšu napsali bratři Alois a Vilém Mrštíkové; hra měla premiéru roku 1894 v pražském Národním divadle."
+  - q: "Do jakého literárního směru a žánru se Maryša řadí?"
+    options: ["Český venkovský realismus a naturalismus — realistická tragédie o pěti jednáních", "Romantismus — lyricko-epická balada", "Klasicismus — satirická komedie", "Absurdní drama — jednoaktovka"]
+    answer: 0
+    explanation: "Maryša je vrcholným dílem českého venkovského realismu (s prvky naturalismu), jde o prozaickou tragédii v pěti jednáních."
+  - q: "Koho Maryša skutečně miluje a koho si musí vzít na nátlak rodičů?"
+    options: ["Miluje Vávru, ale musí si vzít Francka", "Miluje chudého rekruta Francka, ale rodiče ji donutí vzít si bohatého vdovce mlynáře Vávru", "Miluje sedláka Lízala, ale provdá se za mlynáře", "Nemiluje nikoho a chce odejít do kláštera"]
+    answer: 1
+    explanation: "Maryšin otec Lízal dá přednost majetku před štěstím dcery a donutí ji ke svatbě se starším, hrubým mlynářem Vávrou, zatímco Francek je na vojně."
+  - q: "Proč Maryša odmítne po dvou letech utéct s Franckem do Brna?"
+    options: ["Protože už Francka nemiluje", "Ze strachu z ostudy, hříchu a silných náboženských a vesnických tradic", "Protože jí Vávra slíbil polovinu mlýna", "Protože se chce starat o Lízalův statek"]
+    answer: 1
+    explanation: "Silný tlak vesnického prostředí, tradic a víry vede k tomu, že Maryša považuje útěk od manžela za smrtelný hřích a hanbu."
+  - q: "Co bezprostředně vyvolá Maryšino zoufalé rozhodnutí manžela otrávit?"
+    options: ["Vávra jí zakáže navštěvovat kostel", "Vávra se pokusí Francka zastřelit", "Lízal se s ní přestane bavit", "Vávra prodá mlýn"]
+    answer: 1
+    explanation: "Situace se vyhrotí ve chvíli, kdy se žárlivý a surový Vávra pokusí Francka zastřelit — Maryša pak nevidí jiné východisko a nasype Vávrovi jed do kávy."
+  - q: "Jaký jazykový prvek dodává Maryše výraznou autentičnost prostředí?"
+    options: ["Umělý slovanský slang", "Moravské nářečí (kombinace hanáckého, slováckého a brněnského dialektu)", "Latinské odborné výrazy", "Výhradně knižní archaismy 17. století"]
+    answer: 1
+    explanation: "Bratři Mrštíkové věrně zachytili mluvu moravské vesnice pomocí nářečních tvarů (např. ‚Zapomněla sem.‘, ‚Měli zavříno.‘, ‚Černý mně dej.‘)."
+  - q: "Jaký dramatický efekt má závěrečná scéna s kávou?"
+    options: ["Působí komicky a odlehčuje děj", "Běžný, až banální rozhovor o kávě a cukru ostře kontrastuje s vědomím diváka, že v hrnku je jed", "Maryša pronese dlouhý lyrický monolog", "Vávra jed pozná a kávu vylije"]
+    answer: 1
+    explanation: "Úsečné, všední repliky o kávě doplněné napjatými scénickými poznámkami vytvářejí mrazivý dramatický kontrast s nadcházející smrtí."
+  - q: "Jak se změnil postoj Maryšina otce Lízala v průběhu hry?"
+    options: ["Po celou dobu Vávru obhajoval", "Pochopil svou chybu, litoval nuceného sňatku a chtěl Maryšu vzít zpět domů, ale už bylo pozdě", "Odjel za prací do Brna", "Odmítl Vávrovi vyplatit věno až po Maryšině činu"]
+    answer: 1
+    explanation: "Když Lízal viděl, jak Vávra Maryšu bije a ještě se s ním soudí o věno, své chyby litoval — Maryša se však ze studu a hrdosti vrátit odmítla."
+  - q: "Jaký skutečný příběh autory k napsání Maryši inspiroval?"
+    options: ["Osud Mariany Horákové z Těšan na Moravě", "Příběh mladé učitelky z Prahy", "Středověká německá pověst", "Skutečný soudní proces ve Francii"]
+    answer: 0
+    explanation: "Bratři Mrštíkové se inspirovali skutečným životním osudem Mariany Horákové z Těšan (ta však ve skutečnosti svého muže neotrávila)."

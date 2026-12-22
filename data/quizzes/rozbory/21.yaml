@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem románu Zločin a trest a ve kterém století žil?"
+    options: ["Alexandr Sergejevič Puškin — 18. století", "Fjodor Michajlovič Dostojevskij — 19. století", "Franz Kafka — 20. století", "Romain Rolland — 20. století"]
+    answer: 1
+    explanation: "Fjodor Michajlovič Dostojevskij (1821–1881) byl slavný ruský spisovatel 19. století a Zločin a trest patří k jeho vrcholným psychologickým románům."
+  - q: "Kde a kdy se děj románu Zločin a trest odehrává?"
+    options: ["V Moskvě během zimy 1812", "V Petrohradu v Rusku během několika týdnů v létě roku 1865", "V Paříži na konci 19. století", "Na Sibiři v roce 1905"]
+    answer: 1
+    explanation: "Děj se odehrává v horkém, dusném létě roku 1865 v ruském Petrohradu, v chudinských čtvrtích a stísněném podkrovním pokoji."
+  - q: "Jakou teorií si chudý student Rodion Raskolnikov ospravedlňuje vraždu lichvářky?"
+    options: ["Teorií o nevyhnutelném osudu bohů", "Teorií o ‚nadčlověku‘ (výjimečném jedinci), který má právo překročit morální zákon a odstranit ‚parazita‘ pro dobro druhých", "Teorií náboženského vykoupení", "Snahou pomstít smrt svého otce"]
+    answer: 1
+    explanation: "Raskolnikov dělí lidi na obyčejné a výjimečné a domnívá se, že jako ‚nadčlověk‘ má právo zabít chamtivou lichvářku Alenu Ivanovnu a použít její peníze k dobrým skutkům."
+  - q: "Koho Raskolnikov v románu zavraždí?"
+    options: ["Bohatého šlechtice Svidrigajlova", "Starou chamtivou lichvářku Alenu Ivanovnu", "Vyšetřovatele Porfirije Petroviče", "Nápadníka své sestry Petra Lužina"]
+    answer: 1
+    explanation: "Raskolnikov spáchá vraždu staré lichvářky Aleny Ivanovny, kterou považuje za bezcenného parazita, ale zločin v něm okamžitě spustí drtivé výčitky svědomí."
+  - q: "Kdo je Sofja (Soňa) Marmeladovová a jakou roli hraje v Raskolnikovově životě?"
+    options: ["Raskolnikovova sestra, která se chce vdát za Lužina", "Laskavá a obětavá dcera alkoholika donucená k prostituci, která přivede Raskolnikova k přiznání a cestě k pokání", "Vyšetřovatelka petrohradské policie", "Bohatá vdova, která Raskolnikovovi půjčuje peníze"]
+    answer: 1
+    explanation: "Soňa Marmeladovová symbolizuje světlo, soucit a morální spásu; přes vlastní bídu neztrácí lidskost a pomůže Raskolnikovovi přiznat se a nést trest."
+  - q: "Kdo je vyšetřovatel Porfirij Petrovič?"
+    options: ["Raskolnikovův spolubydlící ze studií", "Inteligentní a vnímavý vyšetřovatel, který brzy prokoukne Raskolnikovovu vinu a psychologicky ho vede k doznání", "Otec Soni Marmeladovové", "Pokrytecký nápadník Raskolnikovovy sestry"]
+    answer: 1
+    explanation: "Porfirij Petrovič vede s Raskolnikovem napínavý psychologický souboj a dává mu příležitost k dobrovolnému přiznání a pokání."
+  - q: "Které postavy tvoří Raskolnikovovu nejbližší oporu vedle Soni?"
+    options: ["Věrný přítel Dmitrij Razumichin a sestra Duňa (Avdotja)", "Lichvářka Alena a Petr Lužin", "Arkadij Svidrigajlov a policisté", "Semjon Marmeladov a jeho žena"]
+    answer: 0
+    explanation: "Oddaný přítel Razumichin a morálně pevná sestra Duňa stojí při Raskolnikovovi v jeho nejtěžších chvílích a snaží se mu pomoci."
+  - q: "Jaká zlomová životní zkušenost hluboce ovlivnila samotného F. M. Dostojevského?"
+    options: ["Roku 1849 byl za účast v revolučním kruhu odsouzen k smrti a na poslední chvíli mu trest změnili na čtyři roky nucených prací na Sibiři", "Celý život strávil jako lékař v Paříži", "Byl slavným divadelním hercem u carského dvora", "Zemřel v mládí v souboji"]
+    answer: 0
+    explanation: "Fingovaná poprava a následné čtyři roky ve vězení na Sibiři zásadně proměnily Dostojevského pohled na lidskou duši, vinu a utrpení."
+  - q: "Jakou symboliku Dostojevskij v románu využívá?"
+    options: ["Raskolnikova stísněná místnost symbolizuje bídu a duševní sevření, zatímco Soňa je spojována s motivem světla a naděje", "Zelené linoleum a myš v cele", "Kouzelná píšťala a propast", "Zlatý kolovrat a bouře na jezeru"]
+    answer: 0
+    explanation: "Dostojevskij pracuje se silnými symboly (stísněný pokoj = psychická klec a chudoba, Soňa = světlo a vykoupení), metaforami i ironií."

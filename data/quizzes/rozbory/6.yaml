@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem novely Krysař a ke které generaci se řadí?"
+    options: ["Jaroslav Havlíček — meziválečná psychologická próza", "Viktor Dyk — generace buřičů", "Karel Jaromír Erben — český romantismus", "Alois a Vilém Mrštíkové — venkovský realismus"]
+    answer: 1
+    explanation: "Viktor Dyk (1877–1931) patřil k české generaci buřičů; jeho tvorbu charakterizuje skepse, ironie, individualismus a konflikt snu s realitou."
+  - q: "Do jakého města a prostředí je děj novely Krysař zasazen?"
+    options: ["Do severočeské Jilemnice", "Do německého hanzovního města Hammeln (Hameln)", "Do pražského krematoria", "Do moravské vesnice"]
+    answer: 1
+    explanation: "Děj vychází ze staré pověsti a odehrává se v německém městě Hammeln, v místním hostinci a na vrchu Koppel."
+  - q: "Proč se Krysař rozhodne pomstít obyvatelům města Hammeln?"
+    options: ["Protože mu radní ukradli jeho píšťalu", "Radní mu odmítnou vyplatit odměnu za vyhnání krys a navíc ho zasáhne tragická sebevražda milované Agnes", "Protože ho měšťané vyhnali ještě před příchodem krys", "Kvůli sporu o pozemek s rybářem Seppem"]
+    answer: 1
+    explanation: "Po vyhnání krys mu lakomí radní odmítnou zaplatit, a když navíc jeho milovaná Agnes spáchá sebevraždu, Krysař ztratí poslední důvod k milosrdenství."
+  - q: "Proč spáchá Agnes sebevraždu?"
+    options: ["Krysař odmítl její lásku", "Čeká dítě s jiným mužem (Dlouhým Kristiánem) a tíží ji pocit viny", "Byla odsouzena městskou radou", "Onemocněla smrtelnou nemocí"]
+    answer: 1
+    explanation: "Agnes miluje Krysaře, ale podlehla tlaku okolí a čeká dítě se svým bývalým milencem Dlouhým Kristiánem, což ji dožene k sebevraždě."
+  - q: "Kdo jako jediný z dospělých obyvatel Hammeln přežije zvuk Krysařovy píšťaly a proč?"
+    options: ["Dlouhý Kristián, protože byl mimo město", "Starosta města, protože si ucpal uši", "Rybář Sepp Jörgen, protože vše chápe se zpožděním a píšťala na něj nezapůsobí včas", "Agnesina matka, která se schovala ve sklepě"]
+    answer: 2
+    explanation: "Sepp Jörgen je považován za prostoduchého blázna, protože vše chápe až následující den — právě jeho ‚zpomalenost‘ a čistá duše ho zachrání."
+  - q: "Kam Krysař odvede všechny obyvatele města pomocí kouzelné píšťaly?"
+    options: ["Do moře za městem", "Na vrch Koppel, kde všichni zmizí v propasti", "Do sousedního města za řekou", "Do hlubokého lesa"]
+    answer: 1
+    explanation: "Zhypnotizovaní měšťané následují zvuk píšťaly na vrch Koppel, kde společně s Krysařem padají do propasti (symbolická cesta do ‚sedmihradské země‘)."
+  - q: "Jaký je závěrečný obraz novely Krysař?"
+    options: ["Město lehne popelem", "Sepp Jörgen najde plačící nemluvně a vydává se pro něj hledat matku", "Krysař se vrací a staví nové město", "K městu přichází nová vlna krys"]
+    answer: 1
+    explanation: "Jediní přeživší — prostý rybář Sepp Jörgen a malé nemluvně — symbolizují naději a možnost nového, čistšího začátku."
+  - q: "Čím se vyznačuje jazykový styl Viktora Dyka v Krysaři?"
+    options: ["Dlouhými rozvláčnými souvětími bez dialogů", "Strohým, rytmickým stylem, krátkými údernými větami, symbolismem a lyrizací prózy", "Výhradně moravským nářečím", "Hovorovým vězeňským slangem"]
+    answer: 1
+    explanation: "Dykův styl je úsečný, rytmický a plný opakování i symbolů (píšťala, propast, sedmihradská zem), doplněný o lyrické pasáže a archaismy."
+  - q: "Které další spisovatele řadíme do stejné doby jako Viktora Dyka?"
+    options: ["Fráňa Šrámek, Karel Toman, František Gellner", "Jack Kerouac, William S. Burroughs", "Jean Racine, Pierre Corneille", "Isaac Asimov, Ray Bradbury"]
+    answer: 0
+    explanation: "Fráňa Šrámek, Karel Toman a František Gellner patřili spolu s Viktorem Dykem k české generaci buřičů na přelomu 19. a 20. století."

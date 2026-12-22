@@ -7,11 +7,14 @@ Studijní web pro studenty školy CreativeHill.CZ. Poznámky z maturitních pře
 ```
 nebrecime.cz/
 ├── content/
+│   ├── rozbory/      # Rozbory literárních děl ČJ (1.md … 21.md)
 │   ├── dvk/          # Lekce DVK (1.md … 20.md, chronologie.md)
 │   └── vma/          # Lekce VMA (1.md … 24.md)
 ├── data/
 │   └── quizzes/
-│       └── dvk/      # Kvízová data (1.yaml … N.yaml)
+│       ├── rozbory/  # Kvízová data pro ČJ — Rozbory
+│       ├── dvk/      # Kvízová data (1.yaml … N.yaml)
+│       └── vma/      # Kvízová data VMA
 ├── layouts/
 │   ├── _default/
 │   │   ├── baseof.html   # Základní šablona (head, body wrapper)

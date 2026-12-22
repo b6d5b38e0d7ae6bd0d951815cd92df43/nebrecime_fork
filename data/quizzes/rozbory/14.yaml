@@ -1,0 +1,33 @@
+questions:
+  - q: "Kdo je autorem protiválečné novely (psychologického románu) Petr a Lucie?"
+    options: ["Molière", "Romain Rolland", "Émile Zola", "Ernest Hemingway"]
+    answer: 1
+    explanation: "Francouzský spisovatel Romain Rolland napsal protiválečný milostný příběh Petr a Lucie jako obžalobu nesmyslnosti první světové války."
+  - q: "Kdy a kde se děj knihy Petr a Lucie odehrává?"
+    options: ["V Praze za protektorátu roku 1942", "V Paříži na začátku roku 1918 (od konce ledna do Velkého pátku) během 1. světové války", "V Paříži 17. století za vlády Ludvíka XIV.", "V Petrohradu v létě 1865"]
+    answer: 1
+    explanation: "Příběh se odehrává v posledním roce 1. světové války v bombardované Paříži, od konce ledna 1918 až do Velkého pátku."
+  - q: "Kde se osmnáctiletý Petr a dívka Lucie poprvé potkají?"
+    options: ["V městském parku během deště", "V pařížském metru během náletu, kde se ve tmě náhodně dotknou", "V kostele svatého Gervasia", "V továrně na munici"]
+    answer: 1
+    explanation: "Petr a Lucie se poprvé střetnou v metru během zmatku při náletu; náhodný dotyk ve tmě v Petrovi probudí lásku na první pohled."
+  - q: "Čím se živí Lucie a kde pracuje její matka?"
+    options: ["Lucie učí hudbu a matka je zdravotní sestra", "Lucie se snaží živit malováním (kopiemi obrazů v muzeu) a její matka pracuje v továrně na munici", "Lucie pracuje v knihkupectví a matka šije uniformy", "Obě pocházejí z bohaté šlechtické rodiny"]
+    answer: 1
+    explanation: "Na rozdíl od Petra z bohatší rodiny pochází Lucie ze skromných poměrů — přivydělává si malováním a její matka pracuje na nočních směnách v muniční továrně."
+  - q: "Jaká hrozba se nad Petrem po celou dobu jejich vztahu vznáší?"
+    options: ["Že jeho rodina přijde o majetek", "Že v červnu musí narukovat na frontu do války", "Že se Lucie odstěhuje z Francie", "Že ho bratr Filip udá úřadům"]
+    answer: 1
+    explanation: "Osmnáctiletý Petr má v červnu nastoupit na frontu, a proto se s Lucií snaží prožít společný čas naplno a slíbí si o válce nemluvit."
+  - q: "Kdo je Filip a jaký má vztah k Petrovi?"
+    options: ["Luciin starší bratr, který vztahu brání", "Petrův starší bratr bojující ve válce, který má Petra velmi rád a jeho vztah s Lucií mu přeje", "Petrův učitel malířství", "Mladý kněz v kostele"]
+    answer: 1
+    explanation: "Filip je Petrův starší bratr na frontě; přestože mu Petr kvůli Lucii věnuje méně pozornosti, Filip mladému páru jejich lásku přeje a drží ji v tajnosti."
+  - q: "Jak tragicky končí příběh Petra a Lucie na Velký pátek?"
+    options: ["Petr padne na frontě", "Během bombardování v kostele na náměstí svatého Gervasia je zavalí kostelní pilíř", "Oba spáchají sebevraždu", "Rozdělí je Petrovi rodiče"]
+    answer: 1
+    explanation: "Na Velký pátek se Petr a Lucie vydají do kostela svatého Gervasia, který zasáhne německá bomba a zřícený pilíř oba milence zabije."
+  - q: "Jakou formou vypravěče a jakým jazykem je kniha napsána?"
+    options: ["Ich-forma a vojenský slang", "Er-forma, spisovný jazyk a časté přirovnávání války k živé nestvůře", "Dramatické dialogy bez vypravěče", "Veršovaný román v du-formě"]
+    answer: 1
+    explanation: "Dílo je psáno spisovným jazykem v neutrální er-formě; výrazným motivem je personifikace války jako imaginární nestvůry, která pohlcuje svět."

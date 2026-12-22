@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo napsal antickou tragédii Král Oidipus a kdy přibližně vznikla?"
+    options: ["Homér — kolem roku 800 př. n. l.", "Sofoklés — kolem roku 429 př. n. l.", "Molière — v roce 1668", "Euripidés — v roce 100 n. l."]
+    answer: 1
+    explanation: "Řecký dramatik Sofoklés napsal Krále Oidipa kolem roku 429 př. n. l.; jde o jedno ze stěžejních děl antické tragédie."
+  - q: "Jaká pohroma na začátku hry sužuje město Théby?"
+    options: ["Dlouhotrvající sucho a hladomor", "Morová epidemie", "Obléhání cizím vojskem", "Zemětřesení a povodeň"]
+    answer: 1
+    explanation: "Hra začíná ve chvíli, kdy v Thébách řádí mor a obyvatelé žádají krále Oidipa o pomoc."
+  - q: "Jaká byla věštba z Delf pro ukončení moru v Thébách?"
+    options: ["Oidipus musí opustit trůn ve prospěch Kreóna", "Musí být vypátrán a potrestán vrah předchozího krále Laia", "Město musí přinést zlatou oběť bohům", "Všichni obyvatelé musí odejít do vyhnanství"]
+    answer: 1
+    explanation: "Delfská věštírna oznámí, že mor skončí teprve tehdy, až bude nalezen a potrestán vrah bývalého krále Laia."
+  - q: "Kdo je slepý věštec, který Oidipovi jako první naznačí krutou pravdu?"
+    options: ["Kreón", "Laios", "Teiresiás", "Aischylos"]
+    answer: 2
+    explanation: "Moudrý, avšak slepý věštec Teiresiás nejprve odmítá mluvit, ale pod Oidipovým tlakem mu prozradí, že hledaným vrahem je sám Oidipus."
+  - q: "Jaké strašné tajemství o svém původu Oidipus postupně odhalí?"
+    options: ["Že je synem švagra Kreóna", "Že nevědomky zabil svého skutečného otce Laia a oženil se s vlastní matkou Iokasté", "Že mu trůn neprávem ukradl Teiresiás", "Že pochází z nepřátelské Sparty"]
+    answer: 1
+    explanation: "Oidipus zjistí, že byl jako dítě adoptován, a přestože se snažil věštbě uniknout, nevědomky zabil vlastního otce Laia a vzal si vlastní matku Iokasté."
+  - q: "Jak se zachovají Iokasté a Oidipus poté, co vyjde najevo celá pravda?"
+    options: ["Společně uprchnou do Korintu", "Iokasté se oběsí a Oidipus si sám vypíchne oči a odejde do vyhnanství", "Oba jsou popraveni thébským lidem", "Kreón je uvězní v chrámu"]
+    answer: 1
+    explanation: "Iokasté hrůzu ze zjištění neunese a oběsí se; Oidipus se sám potrestá tím, že si vypíchne oči a odchází z Théb do vyhnanství."
+  - q: "Kdo se po Oidipově odchodu ujímá vlády nad Thébami?"
+    options: ["Teiresiás", "Laios", "Kreón (Oidipův švagr)", "Sbor starších"]
+    answer: 2
+    explanation: "Po Oidipově pádu a odchodu do vyhnanství přebírá vládu nad Thébami jeho švagr Kreón."
+  - q: "Jaký je ústřední motiv tragédie Král Oidipus?"
+    options: ["Kritika maloměšťáctví a lakoty", "Konflikt mezi nevyhnutelným osudem a lidskou svobodnou vůlí", "Odcizení jedince v moderní byrokracii", "Satira na politickou totalitu 20. století"]
+    answer: 1
+    explanation: "Ústředním tématem hry je tragická nevyhnutelnost osudu — čím usilovněji se Oidipus snaží věštbě uniknout, tím jistěji ji naplňuje."
+  - q: "Které další slavné tragédie napsal Sofoklés?"
+    options: ["Antigona, Oidipus na Kolónu, Élektra", "Tartuffe, Misantrop, Don Juan", "Bílá nemoc, Matka", "Maryša, Rok na vsi"]
+    answer: 0
+    explanation: "K Sofoklovým dalším proslulým tragédiím patří Antigona (příběh Oidipovy dcery), Oidipus na Kolónu, Élektra, Trachininky a Filoktét."

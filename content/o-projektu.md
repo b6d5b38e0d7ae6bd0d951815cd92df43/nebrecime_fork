@@ -9,7 +9,7 @@ description: "Kdo stojí za Nebrecime.cz a proč tento web vznikl."
 <div class="about-card">
   <h2>Proč to vzniklo?</h2>
   <p>Studijní materiály na maturitu bývají roztroušené po Google Docs, Drive a různých PDF. Cíl tohoto webu je jednoduchý — dát vše na jedno místo, přehledně a rychle dostupné.</p>
-  <p>Každé téma v sekci <strong>DVK</strong> (Dějiny výtvarné kultury) a <strong>VMA</strong> (Výtvarná maturitní analýza) obsahuje zápisky, audio výklad a interaktivní kvíz pro procvičení.</p>
+  <p>Každé téma v sekci <strong>ČJ — Rozbory</strong> (rozbory literárních děl k maturitě), <strong>DVK</strong> (Dějiny výtvarné kultury) a <strong>VMA</strong> (Výtvarná maturitní analýza) obsahuje přehledné zápisky, ukázky či audio výklad a interaktivní kvíz pro procvičení.</p>
 </div>
 
 <div class="about-card">

@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem básnické sbírky Kytice a v jakých letech vyšla?"
+    options: ["Karel Hynek Mácha — 1836", "Karel Jaromír Erben — poprvé 1853 (12 básní), podruhé 1861 (13 básní)", "Viktor Dyk — 1915", "Alois Mrštík — 1894"]
+    answer: 1
+    explanation: "Kytice z pověstí národních je jedinou básnickou sbírkou K. J. Erbena; roku 1853 obsahovala 12 básní a v roce 1861 přibyla třináctá báseň Lilie."
+  - q: "Jakou kompozici má sbírka Kytice?"
+    options: ["Cyklickou kompozici", "Zrcadlovou (souměrnou) kompozici, kde si protilehlé básně tematicky odpovídají", "Proud vědomí bez jasného řádu", "Rámcovou kompozici s prologem"]
+    answer: 1
+    explanation: "Básně v Kytici jsou uspořádány zrcadlově — např. Kytice a Věštkyně, Poklad a Dceřina kletba nebo Polednice a Vodník spolu tematicky korespondují."
+  - q: "Jaký literární žánr ve sbírce Kytice převažuje?"
+    options: ["Lyricko-epické balady (kromě lyrické Kytice a Věštkyně)", "Satirické bajky", "Absurdní pásma", "Veršované romány"]
+    answer: 0
+    explanation: "Sbírka je tvořena převážně lyricko-epickými baladami s pochmurným dějem a tragickým koncem; úvodní Kytice a závěrečná Věštkyně jsou lyrické."
+  - q: "Jaká je hlavní myšlenka Erbenovy Kytice?"
+    options: ["Oslava bezstarostného měšťanského života", "Neúprosný mravní řád světa — každé provinění je tvrdě potrestáno, zachránit může jen upřímné pokání", "Kritika kapitalismu a průmyslové výroby", "Hledání smyslu vesmíru pomocí humoru"]
+    answer: 1
+    explanation: "V Erbenově světě platí přísný mravní řád: za porušení lidských či přírodních zákonů následuje často krutý trest, i když někdy pomáhá lítost a modlitba."
+  - q: "Která ústřední témata a vztahy se v Kytici nejčastěji opakují?"
+    options: ["Vina a trest, osudovost, smrt a vztah mezi matkou a dítětem", "Válka a život v zákopech", "Cestování vesmírem a byrokracie", "Školní život a dospívání ve městě"]
+    answer: 0
+    explanation: "V mnoha baladách (Polednice, Poklad, Vodník) stojí v centru vztah matky a dítěte, lidové pověry, vina a neúprosný osud."
+  - q: "Jak skončí balada Polednice?"
+    options: ["Polednice dítě odnese do lesa", "Matka ve strachu a snaze dítě ochránit dítě sama nevědomky udusí", "Otec polednici zažene modlitbou", "Dítě uteče k jezeru"]
+    answer: 1
+    explanation: "Matka v rozčilení přivolá na zlobivé dítě Polednici, a když se ho pak v hrůze snaží k sobě přitisknout, sama ho udusí."
+  - q: "Jak se v baladě Zlatý kolovrat odhalí vražda hodné Dorničky?"
+    options: ["Přizná se zlá macecha", "Zločin odhalí zpívající zlatý kolovrat a Dorničku oživí kouzelná voda", "Vše uvidí lesní víly", "Král najde dopis v jejím pokoji"]
+    answer: 1
+    explanation: "Zlatý kolovrat při předení vyzpívá pravdu o vraždě Dorničky; stařeček dívku pomocí živé vody oživí a zlo je po zásluze potrestáno."
+  - q: "Jakým drastickým obrazem vrcholí závěr balady Vodník?"
+    options: ["Dcera se sama utopí v jezeře", "Vodník v bouři hodí ke dveřím chalupy zabité dítě (‚dětská hlava bez tělíčka / a tělíčko bez hlavy‘)", "Matka odpluje s vodníkem na dno", "Jezero vyschne a vodník zmizí"]
+    answer: 1
+    explanation: "Když matka odmítne pustit dceru zpět k vodníkovi, vodník se krutě pomstí a před práh chalupy hodí jejich usmrcené dítě."
+  - q: "Které jazykové prostředky Erben v baladách mistrně využívá?"
+    options: ["Zvukomalbu, zdrobněliny v kontrastu s hrůzou, epizeuxis, archaismy a rychlý dějový spád", "Výhradně volný verš bez rýmu a interpunkce", "Technické termíny a vězeňský slang", "Umělý slang a parodii sci-fi"]
+    answer: 0
+    explanation: "Erben spojuje zvukomalbu (‚bouře hučí‘), něžné zdrobněliny (‚tělíčko‘, ‚matičko‘) v mrazivém kontrastu s tragédií, archaismy i úsečný rytmus."

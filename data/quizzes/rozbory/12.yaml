@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem dystopického románu Mechanický pomeranč?"
+    options: ["George Orwell", "Anthony Burgess", "Aldous Huxley", "Douglas Adams"]
+    answer: 1
+    explanation: "Anglický spisovatel, novinář a hudební skladatel Anthony Burgess napsal Mechanický pomeranč jako provokativní filozofickou a sociální dystopii."
+  - q: "Co symbolizuje samotný název ‚Mechanický pomeranč‘?"
+    options: ["Futuristický vynález britské vlády", "Živou lidskou bytost (‚pomeranč‘), která byla uvnitř naprogramována k poslušnosti jako stroj (‚mechanický‘)", "Název nočního klubu Alexova gangu", "Zbraň používanou policií"]
+    answer: 1
+    explanation: "Název vyjadřuje paradox zbavení svobodné vůle: navenek zůstává člověk živou organickou bytostí, ale uvnitř funguje mechanicky bez práva volby."
+  - q: "Jaká je hlavní filozofická otázka celého románu?"
+    options: ["Zda má věda nahradit umění", "Zda je morální zbavit člověka svobodné vůle a volby mezi dobrem a zlem ve jménu společenského řádu", "Jak přežít po jaderné válce", "Zda má bohatství vliv na štěstí rodiny"]
+    answer: 1
+    explanation: "Burgess zkoumá, zda má dobro bez možnosti svobodné volby vůbec nějakou morální hodnotu, a ukazuje, že ztrátou volby člověk přestává být člověkem."
+  - q: "Jaká nečekaná záliba stojí v ostrém kontrastu s brutalitou patnáctiletého Alexe?"
+    options: ["Sbírání starých knih", "Hluboká láska ke klasické hudbě, zejména k Ludwigu van Beethovenovi", "Péče o opuštěná zvířata", "Malování krajinek"]
+    answer: 1
+    explanation: "Přestože se Alex oddává sadistickému ‚ultra-násilí‘, miluje klasickou hudbu (zvláště Beethovena), která mu je únikem i estetickým ideálem."
+  - q: "Jak se nazývá experimentální psychologická léčba, kterou Alex podstoupí ve vězení?"
+    options: ["Pavlovova metoda", "Ludovikova technika", "Freudova terapie", "Orwellův protokol"]
+    answer: 1
+    explanation: "Ludovikova technika je násilné psychologické přeprogramování, při kterém je Alexovi vštěpován fyzický odpor k násilí (a vedlejším účinkem i k Beethovenově hudbě)."
+  - q: "Jak se jmenuje umělý slang mladých postav, který Burgess pro román vytvořil?"
+    options: ["Newspeak", "Nadsat (kombinace prvků ruštiny a angličtiny)", "Cockney", "Esperanto"]
+    answer: 1
+    explanation: "Umělý slang ‚nadsat‘ (např. ‚druzí‘ z ruského ‚drugové‘) spojuje angličtinu s rusismy a vytváří znepokojivou atmosféru odtržení mládeže od společnosti."
+  - q: "V jaké vypravěčské osobě je Mechanický pomeranč napsán?"
+    options: ["Ve třetí osobě (er-forma)", "V první osobě (ich-forma) přímo z Alexova pohledu", "Formou dopisů mezi vězněm a lékařem", "Dramatickými dialogy bez vypravěče"]
+    answer: 1
+    explanation: "Vyprávění v ich-formě nutí čtenáře vžít se přímo do Alexovy mysli, což zesiluje etické dilema románu."
+  - q: "Jaký byl rozdíl mezi původní britskou a původní americkou verzí románu?"
+    options: ["Americká verze měla jiného hlavního hrdinu", "V americké verzi byla vynechána závěrečná část (21. kapitola), v níž Alex dospívá a sám se rozhodne násilí opustit", "Britská verze byla psána ve verších", "Americká verze se odehrávala v New Yorku"]
+    answer: 1
+    explanation: "V původní britské verzi Alex nakonec dospívá a svobodně se rozhodne opustit násilný život; americké vydání tuto poslední kapitolu původně vypustilo."
+  - q: "Která životní okolnost roku 1959 přiměla Anthonyho Burgesse k horečnému psaní?"
+    options: ["Ztráta zaměstnání v rozhlase", "Mylná diagnóza rakoviny mozku s vyhlídkou méně než roku života, kvůli níž chtěl finančně zajistit manželku", "Sázka s Georgem Orwellem", "Vítězství v literární soutěži"]
+    answer: 1
+    explanation: "Lékaři Burgessovi mylně diagnostikovali nevyléčitelný nádor mozku, a on proto v krátkém čase napsal řadu svých nejslavnějších románů."

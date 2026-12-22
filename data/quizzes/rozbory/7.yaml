@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo napsal básnickou skladbu Kvílení a k jakému hnutí patřil?"
+    options: ["Edgar Allan Poe — gotický romantismus", "Allen Ginsberg — beatnická generace (Beat Generation)", "Ernest Hemingway — ztracená generace", "Ray Bradbury — americké sci-fi"]
+    answer: 1
+    explanation: "Allen Ginsberg (1926–1997) byl nejvýraznějším básníkem americké beatnické generace 50. let 20. století."
+  - q: "Jaká důležitá událost následovala v USA po vydání sbírky Kvílení (1956)?"
+    options: ["Autor za ni okamžitě získal Nobelovu cenu", "Proběhl slavný soudní proces kvůli obvinění z obscénnosti, který skončil vítězstvím svobody slova", "Kniha byla přepsána jako rozhlasový seriál BBC", "Skladba byla zakázána v celém západním světě na 30 let"]
+    answer: 1
+    explanation: "Kvůli otevřenému jazyku a tabuizovaným tématům čelilo Kvílení soudu pro obscénnost, ale rozsudek podpořil svobodu projevu."
+  - q: "Co se stalo při návštěvě Allena Ginsberga v Praze roku 1965?"
+    options: ["Byl oceněn státní cenou", "Studenti ho zvolili králem majálesu a komunistický režim ho krátce nato vyhostil", "Natočil zde filmovou adaptaci Kvílení", "Zůstal v Československu až do roku 1989"]
+    answer: 1
+    explanation: "Pražští studenti zvolili Ginsberga roku 1965 králem majálesu, což vedlo k tomu, že ho komunistické úřady vzápětí vyhostily ze země."
+  - q: "Komu je skladba Kvílení věnována a ke komu promlouvá celá třetí část?"
+    options: ["Jacku Kerouacovi", "Carlu Solomonovi, příteli z psychiatrické léčebny Rockland", "Janu Zábranovi", "Williamu S. Burroughsovi"]
+    answer: 1
+    explanation: "Carl Solomon byl Ginsbergův přítel a spisovatel z psychiatrické léčebny; třetí část k němu promlouvá refrénem ‚Jsem s tebou v Rocklandu‘."
+  - q: "Co symbolizuje starověký bůh Moloch ve druhé části Kvílení?"
+    options: ["Svobodu, jazz a přírodu", "Průmyslovou civilizaci, kapitalismus, válku a bezcitný stát", "Lásku a lidskou solidaritu", "Starověkou antickou moudrost"]
+    answer: 1
+    explanation: "Moloch (původně starověké božstvo vyžadující dětské oběti) zosobňuje v básni odlidštěný moderní systém, peníze, továrny, byrokracii a válku."
+  - q: "Jakou kompozici má básnická skladba Kvílení?"
+    options: ["Pět klasických dějství", "13 zrcadlově uspořádaných balad", "Tři číslované části (I., II., III.) a dodatek (Poznámka pod čarou ke Kvílení)", "Dvanáct kapitol s chronologickým dějem"]
+    answer: 2
+    explanation: "Kvílení nemá klasický děj — skládá se ze tří částí a závěrečné Poznámky pod čarou, založených na proudu vědomí a řetězení obrazů."
+  - q: "Který český překladatel přeložil Kvílení do češtiny?"
+    options: ["Jaroslav Vrchlický", "Jan Zábrana", "Josef Václav Sládek", "Otokar Fischer"]
+    answer: 1
+    explanation: "Slavný český překlad Kvílení pořídil básník a překladatel Jan Zábrana."
+  - q: "Jakou veršovou výstavbu Ginsberg v Kvílení používá?"
+    options: ["Pravidelný trochej se sdruženým rýmem", "Volný verš bez rýmu a klasické interpunkce, inspirovaný lidským dechem a jazzem", "Antický hexametr", "Sonetovou formu"]
+    answer: 1
+    explanation: "Ginsberg píše dlouhým volným veršem bez rýmu a běžné interpunkce; rytmus má připomínat lidský dech a jazzovou improvizaci."
+  - q: "Které dva autory řadíme k dalším americkým beatníkům?"
+    options: ["Jack Kerouac a William S. Burroughs", "John Steinbeck a Ernest Hemingway", "George Orwell a Aldous Huxley", "Nathaniel Hawthorne a Herman Melville"]
+    answer: 0
+    explanation: "Spolu s Ginsbergem tvořili jádro americké Beat Generation prozaici Jack Kerouac (Na cestě) a William S. Burroughs."

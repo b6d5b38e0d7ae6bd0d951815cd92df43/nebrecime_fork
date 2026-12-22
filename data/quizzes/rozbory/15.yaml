@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo napsal román Petrolejové lampy a k jakému literárnímu proudu patří?"
+    options: ["Ladislav Fuks — poválečná hororová groteska", "Jaroslav Havlíček — česká meziválečná psychologická próza", "Viktor Dyk — generace buřičů", "Karel Čapek — demokratický proud"]
+    answer: 1
+    explanation: "Jaroslav Havlíček (1896–1943) patří k nejvýznamnějším představitelům české meziválečné psychologické prózy, zaměřené na nitro postav a maloměstské prostředí."
+  - q: "Kde a kdy se děj Petrolejových lamp odehrává?"
+    options: ["V Praze ve 30. letech 20. století", "V severočeském maloměstě Jilemnice na přelomu 19. a 20. století", "V moravské vesnici v 19. století", "V Petrohradu v roce 1865"]
+    answer: 1
+    explanation: "Román se odehrává na přelomu 19. a 20. století v severočeském maloměstě Jilemnici (autorově rodném městě)."
+  - q: "Jak se jmenuje hlavní hrdinka románu a jak se v průběhu děje vyvíjí?"
+    options: ["Marie Kopfrkinglová — propadne šílenství", "Štěpa Kiliánová — z prostořeké dívky toužící po lásce a rodině se stává silná, obětavá a důstojná žena", "Agnes — spáchá sebevraždu", "Maryša — otráví svého manžela"]
+    answer: 1
+    explanation: "Štěpa Kiliánová je zprvu živelná a společensky neotesaná dívka, ale v tragickém manželství prokáže obrovskou vnitřní sílu a nezlomnou důstojnost."
+  - q: "Za koho se Štěpa provdá a proč si ji její manžel vlastně vezme?"
+    options: ["Za bohatého mlynáře z lásky", "Za svého bratrance Pavla Malinu, který je finančně na dně a bere si ji z vypočítavosti kvůli majetku", "Za venkovského lékaře z rozumu", "Za důstojníka, který brzy odjede do války"]
+    answer: 1
+    explanation: "Bývalý hezký, ale vnitřně prázdný a zadlužený hejsek Pavel Malina si vezme svou sestřenici Štěpu jen kvůli jejímu věnu a majetku."
+  - q: "Jaká degenerativní nemoc zničí Pavla Malinu brzy po svatbě?"
+    options: ["Tuberkulóza", "Syfilida (důsledek jeho dřívějšího hýření)", "Bílá nemoc", "Mor"]
+    answer: 1
+    explanation: "Pavel Malina trpí syfilidou z dřívějšího zhýralého života; nemoc u něj vede k postupnému fyzickému i duševnímu rozkladu."
+  - q: "Jak se Štěpa zachová tváří v tvář manželově nemoci a zradě?"
+    options: ["Okamžitě ho opustí a rozvede se", "Obětavě se ujme role jeho ošetřovatelky i správkyně majetku a zachová si vnitřní sílu", "Podlehne zoufalství a spáchá sebevraždu", "Odjede do Prahy za novým životem"]
+    answer: 1
+    explanation: "Navzdory zničenému snu o šťastné rodině a Pavlova úpadku se Štěpa nezhroutí, stará se o něj i o hospodářství a zůstává symbolem nezdolné vůle žít."
+  - q: "Co v románu symbolizují ‚petrolejové lampy‘ z názvu díla?"
+    options: ["Technický pokrok 20. století", "Vnitřní sílu a naději, která prosvítá temnotou lidského života (a také dobu přelomu století)", "Bohatství maloměstských obchodníků", "Blížící se požár města"]
+    answer: 1
+    explanation: "Název díla je symbolický: petrolejové lampy představují světlo naděje a Štěpinu vnitřní sílu uprostřed temného a pochmurného osudu."
+  - q: "Jaké jazykové a stylové prostředky jsou pro Havlíčkovy Petrolejové lampy typické?"
+    options: ["Věcný, realistický styl, hovorové a dobové výrazy, psychologické detaily a naturalistické popisy úpadku", "Volný verš bez interpunkce", "Komická parodie a umělý slang", "Střídavý rým a zvukomalba"]
+    answer: 0
+    explanation: "Havlíček spojuje strohý realistický styl a dobové či nářeční výrazy s hlubokou psychologizací vnitřních stavů a naturalistickým zobrazením nemoci."
+  - q: "Která další díla napsal Jaroslav Havlíček?"
+    options: ["Neviditelný, Zánik městečka Olšiny", "R.U.R., Krakatit", "Pan Theodor Mundstock, Variace pro temnou strunu", "Rok na vsi, Pohádka máje"]
+    answer: 0
+    explanation: "Vedle Petrolejových lamp proslul Jaroslav Havlíček psychologickým románem Neviditelný a dílem Zánik městečka Olšiny."

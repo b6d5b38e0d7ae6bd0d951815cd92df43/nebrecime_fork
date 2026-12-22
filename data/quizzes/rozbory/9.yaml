@@ -1,0 +1,37 @@
+questions:
+  - q: "Jak znělo vlastní jméno francouzského dramatika Molièra a do jakého směru patří?"
+    options: ["Romain Rolland — realismus", "Jean-Baptiste Poquelin — klasicismus (17. století)", "Jean Racine — romantismus", "Pierre Corneille — baroko"]
+    answer: 1
+    explanation: "Molière, vlastním jménem Jean-Baptiste Poquelin (1622–1673), byl nejslavnějším francouzským autorem klasicistních satirických komedií."
+  - q: "Jaký je literární žánr a forma Lakomce?"
+    options: ["Veršovaná tragédie o třech jednáních", "Charakterová a satirická komedie o pěti jednáních psaná v próze", "Psychologický román", "Absurdní jednoaktovka"]
+    answer: 1
+    explanation: "Lakomec je pětiaktová charakterová a satirická komedie; na rozdíl od řady jiných Molièrových her je psána v próze, nikoli ve verších."
+  - q: "Kterou klasicistní zásadu hra Lakomec důsledně dodržuje?"
+    options: ["Zásadu proudu vědomí", "Zásadu tří jednot — místa, času (jeden den) a děje", "Zásadu zrcadlové kompozice", "Zásadu cyklického návratu na začátek"]
+    answer: 1
+    explanation: "V souladu s klasicismem se celý děj odehrává na jednom místě (Harpagonův dům a zahrada), během jediného dne a sleduje jednotnou zápletku."
+  - q: "Co je ústředním symbolem Harpagonovy chorobné lakoty?"
+    options: ["Zlatý prsten po zesnulé ženě", "Zakopaná truhlička s deseti tisíci zlaťáky na zahradě", "Jeho rodinný zámek v Paříži", "Smlouva o pronájmu kočáru"]
+    answer: 1
+    explanation: "Truhlička s deseti tisíci zlaťáky zakopaná na zahradě je pro Harpagona cennější než štěstí vlastních dětí i celá rodina."
+  - q: "Koho chce Harpagon proti její vůli provdat bez věna za starého boháče Anselma?"
+    options: ["Marianu", "Svoji dceru Elišku", "Služku Frosinu", "Svoji neteř"]
+    answer: 1
+    explanation: "Harpagon chce dceru Elišku provdat za bohatého starce Anselma hlavně proto, že ji Anselm chce bez věna — přestože Eliška tajně miluje správce Valéra."
+  - q: "Kdo ukradne Harpagonovi ze zahrady zakopanou pokladničku a pomůže tak rozuzlit situaci?"
+    options: ["Správce Valér", "Kleantův mazaný sluha Čipera (La Flèche)", "Bohatý šlechtic Anselm", "Sám Kleantes během noci"]
+    answer: 1
+    explanation: "Sluha Čipera Harpagona nesnáší, najde na zahradě zakopanou truhličku a ukradne ji, což Kleantovi poskytne páku k vyjednávání s otcem."
+  - q: "Kým se v závěru hry ukáže být bohatý Anselm?"
+    options: ["Přestrojeným královským soudcem", "Ztraceným urozeným otcem Valéra a Mariany", "Harpagonovým dávným bratrem", "Chudým podvodníkem"]
+    answer: 1
+    explanation: "V závěrečném nečekaném rozuzlení se ukáže, že Anselm je šlechtic a ztracený otec sourozenců Valéra a Mariany."
+  - q: "Pod jakou podmínkou Harpagon nakonec svolí ke sňatkům svých dětí?"
+    options: ["Když se děti odstěhují z Paříže", "Když dostane zpět svou truhličku s penězi a nebude muset platit svatbu ani věno", "Když mu Kleantes splatí všechny dluhy s úroky", "Když se Valér stane jeho bezplatným sluhou"]
+    answer: 1
+    explanation: "Harpagon zůstává nenapravitelným lakomcem až do konce: souhlasí se sňatky, jakmile dostane zpět pokladničku a Anselm zaplatí všechny výdaje."
+  - q: "Které jazykové prostředky dominují slavnému Harpagonovu monologu po krádeži pokladničky?"
+    options: ["Gradace, výčty, řečnické otázky, apostrofa k penězům a hyperbola", "Klidný věcný popis a latinská terminologie", "Volný verš bez interpunkce", "Moravské nářečí a úsečné věty"]
+    answer: 0
+    explanation: "Harpagonův panický monolog stojí na stupňovaných výčtech (‚Zloději! Vrahové!‘), řečnických otázkách, personifikaci peněz (‚Můj příteli‘) a nadsázce."

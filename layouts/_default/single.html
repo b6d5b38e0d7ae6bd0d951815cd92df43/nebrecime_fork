@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ $sectionQuizzes := index site.Data.quizzes .Section }}
+{{ $sectionQuizzes := index hugo.Data.quizzes .Section }}
 {{ $hasQuiz := and $sectionQuizzes (index $sectionQuizzes .File.ContentBaseName) }}
 <nav>
 	<a href="{{ "/" | relURL }}">Domov</a>

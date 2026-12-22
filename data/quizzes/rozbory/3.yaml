@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem Evžena Oněgina a do jakého literárního směru dílo patří?"
+    options: ["F. M. Dostojevskij — realismus", "Alexandr Sergejevič Puškin — ruský romantismus", "Michail Jurjevič Lermontov — klasicismus", "Lev Nikolajevič Tolstoj — naturalismus"]
+    answer: 1
+    explanation: "Alexandr Sergejevič Puškin (1799–1837) byl průkopníkem ruského romantismu a bývá označován za otce moderní ruské literatury."
+  - q: "Jaký je literární žánr Evžena Oněgina?"
+    options: ["Psychologický román v próze", "Veršovaný román", "Satirická komedie", "Sbírka balad"]
+    answer: 1
+    explanation: "Evžen Oněgin je ikonickým příkladem veršovaného románu — literárního díla psaného ve verších, které spojuje epiku románu s lyrikou."
+  - q: "Který typ literárního hrdiny ztělesňuje Evžen Oněgin?"
+    options: ["Odbojného revolucionáře bojujícího za svobodu", "Znuděného, cynického šlechtice odcizeného společnosti (tzv. zbytečný člověk)", "Skromného venkovského lékaře", "Chudého studenta posedlého teorií nadčlověka"]
+    answer: 1
+    explanation: "Oněgin je mladý šlechtic znuděný povrchním petrohradským životem, cynický a neschopný naplnit svůj život smyslem či láskou."
+  - q: "Jak reaguje Oněgin, když mu mladá venkovská dívka Taťána v dopise vyzná lásku?"
+    options: ["Okamžitě ji požádá o ruku", "Její city chladně odmítne a považuje ji za naivní", "Uteče bez odpovědi do Moskvy", "Doporučí jí, aby si vzala Lenského"]
+    answer: 1
+    explanation: "Oněgin na Taťánino upřímné vyznání reaguje chladně a poučuje ji, že není stvořen pro rodinný život."
+  - q: "Jaký tragický osud potká Oněginova přítele, básníka Vladimíra Lenského?"
+    options: ["Zemře na tuberkulózu", "Zahyne v souboji s Oněginem", "Spáchá sebevraždu kvůli Olze", "Je poslán do vyhnanství na Sibiř"]
+    answer: 1
+    explanation: "Kvůli Oněginovu provokativnímu flirtování s Olgou na plese jej žárlivý Lenský vyzve na souboj, v němž Oněgin svého přítele zastřelí."
+  - q: "Jak se situace mezi Oněginem a Taťánou obrátí po letech v závěru díla?"
+    options: ["Taťána na Oněgina stále čeká na venkově", "Oněgin se do vdané Taťány zamiluje, ale ona ho ze zásady a věrnosti manželovi odmítne", "Oba společně odjedou do zahraničí", "Taťána se provdá za Lenského bratra"]
+    answer: 1
+    explanation: "Po letech se Oněgin setkává s Taťánou jako vznešenou vdanou šlechtičnou; tentokrát jí vyznává lásku on, ale Taťána ho odmítne, přestože ho kdysi milovala."
+  - q: "Kdo je Olga Larinová?"
+    options: ["Oněginova sestra z Petrohradu", "Veselá a povrchnější sestra Taťány, snoubenka Lenského", "Taťánina matka", "Bohatá petrohradská kněžna"]
+    answer: 1
+    explanation: "Olga je Taťánina lehkomyslná a společenská sestra, která je zasnoubená s idealistickým básníkem Lenským."
+  - q: "Jakou formou vypravěče je Evžen Oněgin psán?"
+    options: ["Čistou ich-formou z pohledu Taťány", "Er-formou", "Dramatickými dialogy bez vypravěče", "Formou deníkových záznamů Lenského"]
+    answer: 1
+    explanation: "Dílo je vyprávěno v er-formě (třetí osobě), obohacené o autorské komentáře, ironii a lyrické pasáže."
+  - q: "Jakým způsobem tragicky zemřel sám autor Alexandr Sergejevič Puškin?"
+    options: ["Ve vyhnanství na Sibiři", "V roce 1837 v souboji na obranu cti své manželky", "Zkolaboval přímo na divadelním jevišti", "Zemřel na tuberkulózu v sanatoriu"]
+    answer: 1
+    explanation: "Podobně jako jeho postava Lenský byl i sám Puškin roku 1837 smrtelně zraněn v souboji, kterým bránil čest své manželky Natalije."

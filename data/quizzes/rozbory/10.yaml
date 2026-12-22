@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem Marťanské kroniky a jak sám sebe označoval díky svému sebevzdělávání?"
+    options: ["Isaac Asimov — ‚profesor budoucnosti‘", "Ray Bradbury — ‚absolvent knihovny‘", "Douglas Adams — ‚stopař galaxie‘", "Arthur C. Clarke — ‚kronikář vesmíru‘"]
+    answer: 1
+    explanation: "Ray Bradbury neměl prostředky na univerzitu, vzdělával se sám v knihovnách a rád se označoval za ‚absolventa knihovny‘."
+  - q: "Jakou žánrovou a kompoziční podobu má Marťanská kronika?"
+    options: ["Divadelní hra o pěti jednáních", "Sbírka volně propojených sci-fi povídek a vinět tvořících chronologický přehled kolonizace Marsu", "Veršovaná básnická skladba", "Klasický životopisný román s jedním hrdinou"]
+    answer: 1
+    explanation: "Marťanská kronika nemá jednoho tradičního hlavního hrdinu — jde o chronologicky propojenou mozaiku povídek a vinět o lidské kolonizaci Marsu."
+  - q: "Na jakou skutečnou historickou událost je kolonizace Marsu v knize alegorií?"
+    options: ["Na francouzskou revoluci", "Na kolonizaci Ameriky a zničení původního obyvatelstva", "Na rozpad Rakouska-Uherska", "Na pád Římské říše"]
+    answer: 1
+    explanation: "Bradbury využívá kolonizaci Marsu jako alegorii osidlování Ameriky, při němž přistěhovalci zničili původní kulturu a přinesli s sebou své předsudky."
+  - q: "Jak se lidští kolonisté na Marsu chovají k novému světu?"
+    options: ["Citlivě se učí marťanským tradicím a žijí v souladu s planetou", "Přinášejí s sebou konzumní kulturu, staví kopie amerických měst a ničí původní civilizaci", "Mars ihned opustí a prohlásí ho za rezervaci", "Založí na něm vědeckou utopii bez peněz"]
+    answer: 1
+    explanation: "Místo respektu k původní kráse Marsu na něm lidé staví americká města, šíří konzum a nevědomky i bezohledně ničí domorodou marťanskou kulturu."
+  - q: "Kdo je kapitán Wilder?"
+    options: ["Velitel, který nařídí bombardování Marsu", "Jeden z prvních průzkumníků Marsu, který se snaží chránit marťanskou kulturu a je zklamán lidmi", "Poslední přeživší Marťan", "Prezident pozemské vlády"]
+    answer: 1
+    explanation: "Kapitán Wilder patří k prvním průzkumníkům planety, kteří chápou hodnotu marťanské civilizace a cítí znechucení nad chováním lidských osadníků."
+  - q: "Jaká katastrofa postihne v průběhu knihy planetu Zemi?"
+    options: ["Srážka s asteroidem", "Zničení jadernou válkou", "Globální pandemie", "Demolice kvůli mezihvězdné dálnici"]
+    answer: 1
+    explanation: "V průběhu děje je Země zničena jadernou válkou, což odráží autorovy obavy ze studené války a jaderného zbrojení."
+  - q: "Jak kniha symbolicky končí?"
+    options: ["Všichni lidé se vrátí na zničenou Zemi", "Rodina usazená na Marsu se stává ‚novými Marťany‘ a nabízí záblesk naděje pro budoucnost", "Mars pohltí černá díra", "Na Mars přiletí nepřátelská rasa z jiné galaxie"]
+    answer: 1
+    explanation: "V závěrečné kapitole se rodina přeživších usadí na Marsu, pohlédne na svůj odraz ve vodě jako ‚noví Marťané‘ a otevírá naději na lepší začátek."
+  - q: "Čím je typický Bradburyho jazykový styl v Marťanské kronice?"
+    options: ["Čistě technickými nákresy a odborným žargonem", "Poetickým, lyrickým a obrazným stylem s bohatými metaforami a alegorií", "Hovorovým slangem a vulgarismy", "Dramatickými dialogy bez popisů"]
+    answer: 1
+    explanation: "Na žánr sci-fi neobvykle poetický a lyrický jazyk plný metafor a dramatické ironie je typickým znakem Bradburyho rukopisu."
+  - q: "Které další slavné dystopické dílo napsal Ray Bradbury?"
+    options: ["451 stupňů Fahrenheita", "1984", "Konec civilizace", "Mechanický pomeranč"]
+    answer: 0
+    explanation: "Kromě Marťanské kroniky proslul Ray Bradbury zejména románem 451 stupňů Fahrenheita, Ilustrovaným mužem a povídkou Kaleidoskop."

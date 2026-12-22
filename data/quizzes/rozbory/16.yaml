@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem Proměny a v jakém jazyce tvořil?"
+    options: ["Karel Čapek — v češtině", "Franz Kafka — pražský německy píšící spisovatel", "Bertolt Brecht — vídeňský básník", "Jaroslav Havlíček — v češtině"]
+    answer: 1
+    explanation: "Franz Kafka (1883–1924) byl pražský německy píšící spisovatel, jehož absurdní a existenciální próza zásadně ovlivnila světovou literaturu 20. století."
+  - q: "Jakým povoláním se živil hlavní hrdina Řehoř Samsa před svou proměnou?"
+    options: ["Úředník v bance", "Obchodní cestující, který byl finanční oporou celé rodiny", "Učitel na gymnáziu", "Lékař v chudobinci"]
+    answer: 1
+    explanation: "Řehoř Samsa pracoval jako obchodní cestující a svou prací splácel dluhy a živil rodiče i sestru."
+  - q: "Co se Řehořovi stane hned na začátku příběhu?"
+    options: ["Ztratí paměť a nepoznává svou rodinu", "Jednoho rána se probudí proměněný v obrovský hmyz", "Uteče z domova do cizí země", "Ocitne se před absurdním soudem"]
+    answer: 1
+    explanation: "Děj začíná bez vysvětlení absurdní událostí — Řehoř se probudí ve svém pokoji proměněný v obrovský hmyz."
+  - q: "Co je ústřední myšlenkou a metaforou Řehořovy proměny v hmyz?"
+    options: ["Oslava přírody a biologie", "Odcizení — od sebe samého, od vlastní rodiny i od společnosti", "Kritika válečného fanatismu", "Hledání romantické lásky"]
+    answer: 1
+    explanation: "Proměna v hmyz je silnou metaforou naprostého odcizení, izolace, bezmoci a ztráty lidské hodnoty ve chvíli, kdy člověk přestane být užitečný."
+  - q: "Jak se v průběhu příběhu mění vztah sestry Gréty k Řehořovi?"
+    options: ["Od začátku ho nenávidí a odmítá za ním chodit", "Zpočátku se o něj stará s láskou a péčí, ale postupně k němu cítí odpor a nakonec navrhne, aby se ho zbavili", "Po celou dobu ho brání před rodiči a uteče s ním", "Vůbec se o jeho proměně nedozví"]
+    answer: 1
+    explanation: "Gréta zpočátku jako jediná o bratra pečuje, ale vyčerpání a nechuť v ní nakonec převládnou a sama prohlásí, že ‚to‘ musí z domu."
+  - q: "Kde se celý příběh Proměny odehrává?"
+    options: ["V hotelu během služební cesty", "V bytě rodiny Samsových, především v Řehořově pokoji", "V pojišťovací kanceláři v Praze", "Na venkovské usedlosti"]
+    answer: 1
+    explanation: "Stísněný prostor rodinného bytu a chátrajícího Řehořova pokoje umocňuje pocit vězení, izolace a bezmoci."
+  - q: "Jakou formou vypravěče je Proměna psána?"
+    options: ["Ich-forma z pohledu Gréty", "Er-forma s častým využitím vnitřního monologu Řehoře", "Dramatická forma bez vypravěče", "Du-forma"]
+    answer: 1
+    explanation: "Kafka využívá er-formu doplněnou o vnitřní monology, díky nimž čtenář sleduje Řehořovy lidské myšlenky v nelidském těle."
+  - q: "Jak skončí osud Řehoře Samsy?"
+    options: ["Jednoho rána se opět promění zpět v člověka", "Umírá osamělý a opuštěný ve svém pokoji, načež rodina pocítí úlevu", "Uteče oknem do města", "Vyléčí ho rodinný lékař"]
+    answer: 1
+    explanation: "Zraněný, vyhladovělý a rodinou zavržený Řehoř nakonec v samotě umírá a pro rodinu je jeho smrt vysvobozením."
+  - q: "Která další slavná díla napsal Franz Kafka?"
+    options: ["Proces, Zámek, Amerika", "Zločin a trest, Bílé noci", "Spalovač mrtvol, Pan Theodor Mundstock", "Mechanický pomeranč, 1985"]
+    answer: 0
+    explanation: "Kromě Proměny patří k nejznámějším Kafkovým dílům nedokončené romány Proces, Zámek a Amerika (Nezvěstný)."

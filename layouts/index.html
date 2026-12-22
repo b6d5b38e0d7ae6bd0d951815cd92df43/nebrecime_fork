@@ -7,6 +7,7 @@
 {{ define "main" }}
 <nav>
 	<a href="#cestina">Čeština</a>
+	<a href="#rozbory">ČJ — Rozbory</a>
 	<a href="#dvk">DVK</a>
 	<a href="#vma">VMA</a>
 	<a href="#uzitecne-odkazy">Užitečné odkazy</a>
@@ -50,6 +51,42 @@
 			<span class="num">77</span>
 			Google Drive
 		</a>
+		<a href="{{ "/cestina/20-hotovych-dany-machy.zip" | relURL }}" download data-search="čeština 20 hotových rozborů zip stažení">
+			<span class="num">—</span>
+			20 hotových rozborů (ZIP)
+			<img class="file-icon" src="{{ "/img/icons/download.svg" | relURL }}" alt="" />
+		</a>
+		<a href="{{ "/cestina/KNÍŽKY-K-MATURITĚ.docx" | relURL }}" download data-search="čeština knížky k maturitě docx">
+			<span class="num">—</span>
+			Knížky k maturitě (DOCX)
+			<img class="file-icon" src="{{ "/img/icons/download.svg" | relURL }}" alt="" />
+		</a>
+		<a href="{{ "/cestina/MUJ SEZNAM.PNG" | relURL }}" target="_blank" data-search="čeština můj seznam četby png">
+			<span class="num">—</span>
+			Můj seznam četby (PNG)
+			<img class="file-icon" src="{{ "/img/icons/file-text.svg" | relURL }}" alt="" />
+		</a>
+	</nav>
+	</div>
+
+	<div class="topic-section" data-section="rozbory">
+	<div class="heading-flex" id="rozbory">
+		<h1>ČJ — Rozbory</h1>
+		<span class="heading-label">by Hanuš Valenta</span>
+	</div>
+	<nav>
+		{{ range seq 1 25 }}
+		{{ $num := . }}
+		{{ $page := site.GetPage (printf "/rozbory/%d" $num) }}
+		{{ if $page }}
+		{{ $hasQuiz := index (index hugo.Data.quizzes "rozbory") (string $num) }}
+		<a href="{{ $page.RelPermalink }}" data-search="rozbory čj čeština četba {{ printf "%02d" $num }} {{ (default $page.Title $page.Params.smallTitle) | plainify | lower }}">
+			<span class="num">{{ printf "%02d" $num }}</span>
+			{{ (default $page.Title $page.Params.smallTitle) | safeHTML }}
+			{{ if $hasQuiz }}<span class="quiz-tag">Quiz</span>{{ end }}
+		</a>
+		{{ end }}
+		{{ end }}
 	</nav>
 	</div>
 
@@ -68,7 +105,7 @@
 		{{ $num := . }}
 		{{ $page := site.GetPage (printf "/dvk/%d" $num) }}
 		{{ if $page }}
-		{{ $hasQuiz := index (index site.Data.quizzes "dvk") (string $num) }}
+		{{ $hasQuiz := index (index hugo.Data.quizzes "dvk") (string $num) }}
 		<a href="{{ $page.RelPermalink }}" data-search="dvk {{ printf "%02d" $num }} {{ (default $page.Title $page.Params.smallTitle) | plainify | lower }}">
 			<span class="num">{{ printf "%02d" $num }}</span>
 			{{ (default $page.Title $page.Params.smallTitle) | safeHTML }}
@@ -98,7 +135,7 @@
 		{{ $num := . }}
 		{{ $page := site.GetPage (printf "/vma/%d" $num) }}
 		{{ if $page }}
-		{{ $hasQuiz := index (index site.Data.quizzes "vma") (string $num) }}
+		{{ $hasQuiz := index (index hugo.Data.quizzes "vma") (string $num) }}
 		<a href="{{ $page.RelPermalink }}" data-search="vma {{ printf "%02d" $num }} {{ (default $page.Title $page.Params.smallTitle) | plainify | lower }}">
 			<span class="num">{{ printf "%02d" $num }}</span>
 			{{ (default $page.Title $page.Params.smallTitle) | safeHTML }}
@@ -106,7 +143,7 @@
 		</a>
 		{{ end }}
 		{{ end }}
-		<a href="https://creativehill.cz/data/VMA-maturitní-otázky-oboru-VMA-pro-rok-2025-2026.pdf" target="_blank" data-search="vma oborové otázky pdf">
+		<a href="{{ "/vma/VMA-maturitní-otázky-oboru-VMA-pro-rok-2025-2026.pdf" | relURL }}" target="_blank" data-search="vma oborové otázky pdf">
 			<span class="num">—</span>
 			Oborové otázky
 			<img class="file-icon" src="{{ "/img/icons/file-text.svg" | relURL }}" alt="" />
@@ -146,9 +183,19 @@
 			DVK Obrazové přílohy
 			<img class="file-icon" src="{{ "/img/icons/download.svg" | relURL }}" alt="" />
 		</a>
-		<a href="https://creativehill.cz/data/VMA-maturitní-otázky-oboru-VMA-pro-rok-2025-2026.pdf" download>
+		<a href="{{ "/vma/VMA-maturitní-otázky-oboru-VMA-pro-rok-2025-2026.pdf" | relURL }}" download>
 			<span class="num">—</span>
-			VMA Oborové otázky
+			VMA Oborové otázky (PDF)
+			<img class="file-icon" src="{{ "/img/icons/download.svg" | relURL }}" alt="" />
+		</a>
+		<a href="{{ "/cestina/20-hotovych-dany-machy.zip" | relURL }}" download>
+			<span class="num">—</span>
+			Čeština — 20 hotových rozborů (ZIP)
+			<img class="file-icon" src="{{ "/img/icons/download.svg" | relURL }}" alt="" />
+		</a>
+		<a href="{{ "/cestina/KNÍŽKY-K-MATURITĚ.docx" | relURL }}" download>
+			<span class="num">—</span>
+			Čeština — Knížky k maturitě (DOCX)
 			<img class="file-icon" src="{{ "/img/icons/download.svg" | relURL }}" alt="" />
 		</a>
 	</nav>

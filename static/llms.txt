@@ -5,6 +5,7 @@
 ## Core Content
 
 [Čeština](/cestina) – Vypracovaný podklady pro český jazyk (autor Dany Machy) a napojení na Google Drive.
+[ČJ — Rozbory](/rozbory) – 21 rozborů literárních děl k maturitě (autor Hanuš Valenta) s ukázkami, jazykovým rozborem a interaktivními kvízy.
 [DVK - Dějiny výtvarné kultury](/dvk) – 20 sfouknutých maturitních otázek od pravěku po 21. století. Součástí je chronologie, obrazový přílohy a QUIZ k většině témat.
 [VMA - Výpočetní technika](/vma) – 24 hard-skills otázek (od HW, přes sítě, weby v HTML/PHP/JS, až po Javu, C++, SQL a kryptologii). Včetně kvízů.
 [DVK Google Docs](#) – Komplet vypracovaný texty pro dějiny umění nasdílený v jednom dokumentu.

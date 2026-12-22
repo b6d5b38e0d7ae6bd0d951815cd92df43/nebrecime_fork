@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem Stopařova průvodce po Galaxii a v jaké podobě dílo původně vzniklo?"
+    options: ["Ray Bradbury — jako povídková sbírka v časopise", "Douglas Adams — původně jako rozhlasový seriál pro BBC", "Terry Pratchett — jako divadelní hra", "Anthony Burgess — jako filmový scénář"]
+    answer: 1
+    explanation: "Anglický spisovatel a humorista Douglas Adams vytvořil Stopařova průvodce nejprve jako rozhlasový seriál pro BBC a teprve poté ho zpracoval knižně."
+  - q: "Proč je na začátku příběhu zničena planeta Země?"
+    options: ["Zasáhne ji jaderná válka", "Mimozemští Vogoni ji zdemolují, aby uvolnili místo pro mezihvězdnou dálnici", "Srazí se s planetou Magrathea", "Zničí ji porucha lodi Zlaté srdce"]
+    answer: 1
+    explanation: "Byrokraticky posedlí Vogoni zničí Zemi kvůli stavbě hyperprostorové dálnice — přesně ve stejný den, kdy se Arthur snaží zachránit svůj dům před pozemským obchvatem."
+  - q: "Kdo je Arthur Dent?"
+    options: ["Prezident galaxie se dvěma hlavami", "Nenápadný, poněkud nemotorný Angličan — symbol obyčejného člověka v absurdním vesmíru", "Mimozemšťan z okolí Betelgeuse", "Tvůrce planet na Magrathee"]
+    answer: 1
+    explanation: "Arthur Dent je typický britský ‚obyčejný člověk‘, který se v županu nedobrovolně ocitne uprostřed chaotického vesmírného dobrodružství."
+  - q: "Kým ve skutečnosti je Arthurův přítel Ford Prefect?"
+    options: ["Tajným agentem britské vlády", "Mimozemšťanem z okolí Betelgeuse a badatelem pro knihu Stopařův průvodce po Galaxii, který strávil 15 let na Zemi", "Vogonským kapitánem", "Vynálezcem superpočítače"]
+    answer: 1
+    explanation: "Ford Prefect je terénní výzkumník pro encyklopedii Stopařův průvodce po Galaxii a těsně před zničením Země Arthura zachrání."
+  - q: "Čím je výjimečný prezident galaxie Zafod Bíblbrox a jeho loď Zlaté srdce?"
+    options: ["Má dvě hlavy a tři ruce a loď má nekonečně nepravděpodobný pohon", "Je to neviditelný robot a loď pohání sluneční plachty", "Má čtyři nohy a loď cestuje jen v čase", "Je to bývalý učitel ze Země"]
+    answer: 0
+    explanation: "Excentrický a narcistický Zafod Bíblbrox má dvě hlavy a tři ruce; spolu s Trillian zachrání Arthura a Forda na lodi Zlaté srdce s nekonečně nepravděpodobným pohonem."
+  - q: "Jakou slavnou odpověď na ‚Otázku o životě, vesmíru a vůbec o všem‘ kniha přináší?"
+    options: ["0", "7", "42", "1984"]
+    answer: 2
+    explanation: "Slavná odpověď ‚42‘ je alegorií a satirou na lidskou posedlost hledáním smyslu života — bez znalosti správné otázky je samotná odpověď k ničemu."
+  - q: "Jakou pravdu se postavy dozvědí na legendární planetě Magrathea o Zemi?"
+    options: ["Že Země byla posledním útočištěm lidstva", "Že Země byla ve skutečnosti obrovský superpočítač, který měl vypočítat samotnou ‚Otázku‘ k odpovědi 42", "Že Země vůbec neexistovala", "Že na Zemi žili původně Vogoni"]
+    answer: 1
+    explanation: "Na planetě Magrathea vyjde najevo, že Země byla gigantický organický počítač postavený k nalezení správné otázky na odpověď 42."
+  - q: "Do jakého literárního žánru a tónu Stopařův průvodce po Galaxii patří?"
+    options: ["Temná gotická tragédie", "Komická sci-fi, absurdní humor, satira a parodie", "Realistický psychologický román", "Lyricko-epická balada"]
+    answer: 1
+    explanation: "Adams paroduje žánr sci-fi a pomocí absurdního britského humoru satirizuje byrokracii, technologie i filozofické hledání smyslu."
+  - q: "S jakou slavnou komediální skupinou Douglas Adams na začátku kariéry krátce spolupracoval?"
+    options: ["Monty Python", "Divadlo Járy Cimrmana", "Saturday Night Live", "The Marx Brothers"]
+    answer: 0
+    explanation: "Adams se na počátku své dráhy seznámil se členy britské skupiny Monty Python a získal dokonce scenáristický kredit v jejich seriálu."

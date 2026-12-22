@@ -1,0 +1,37 @@
+questions:
+  - q: "Kdo je autorem novely O myších a lidech a jaké významné ocenění získal roku 1962?"
+    options: ["Ernest Hemingway — Pulitzerovu cenu", "John Steinbeck — Nobelovu cenu za literaturu", "F. Scott Fitzgerald — Bookerovu cenu", "William Faulkner — Zlatou palmu"]
+    answer: 1
+    explanation: "Americký spisovatel John Steinbeck získal v roce 1962 Nobelovu cenu za literaturu; čerpal ze své zkušenosti dělníka na kalifornských farmách."
+  - q: "Kdy a kde se novela O myších a lidech odehrává?"
+    options: ["V New Yorku v 50. letech 20. století", "V Kalifornii ve 30. letech 20. století během Velké hospodářské krize", "Na Kubě v polovině 20. století", "V Louisianě v cele smrti"]
+    answer: 1
+    explanation: "Příběh migrujících zemědělských dělníků se odehrává na kalifornském ranči ve 30. letech během Velké hospodářské krize."
+  - q: "Jaký společný sen drží George a Lennieho nad vodou?"
+    options: ["Že vyhrají v loterii a odjedou do Evropy", "Že si jednou koupí vlastní malý pozemek, kde se usadí a Lennie bude chovat králíky", "Že se stanou majiteli ranče", "Že najdou zlato v kalifornských horách"]
+    answer: 1
+    explanation: "Společný sen o malé farmě a králících symbolizuje naději, svobodu a americký sen, k němuž se George s Lenniem stále vracejí."
+  - q: "Jaký je hlavní rozdíl mezi povahou George Miltona a Lennieho Smalla?"
+    options: ["George je fyzicky obrovský, Lennie je drobný a chytrý", "George je chytrý, praktický a unavený ochránce; Lennie je fyzicky obrovsky silný, ale mentálně zaostalý s dětskou duší", "Oba jsou vzdělaní novináři", "Lennie vede ranč a George je jeho zaměstnanec"]
+    answer: 1
+    explanation: "George se o Lennieho stará a přemýšlí za oba, zatímco fyzicky mimořádně silný Lennie si neuvědomuje svou sílu a bez George je ztracen."
+  - q: "Jaká Lennieho dětská touha vede postupně k tragédii?"
+    options: ["Touha cestovat vlakem", "Touha hladit hebké věci (myši, štěňata, vlasy), přičemž svou silou nechtěně ubližuje", "Touha stát se boxerem", "Touha vlastnit koně"]
+    answer: 1
+    explanation: "Lennie miluje hladit hebké věci, ale svou nekontrolovanou silou neúmyslně zabíjí myši, štěně a nakonec v panice i Curleyovu ženu."
+  - q: "Co v novele slouží jako předzvěst Lennieho tragického osudu?"
+    options: ["Zabití starého Candyho psa a Lennieho neúmyslné usmrcení myší a štěněte", "Požár stodoly na ranči", "Bouře nad Kalifornií", "Georgeův dopis z domova"]
+    answer: 0
+    explanation: "Zastřelení starého bezmocného Candyho psa a Lennieho nehody s myšmi a štěnětem jsou literární předzvěstí toho, jak tragicky příběh vyvrcholí."
+  - q: "Proč George na konci novely sám zastřelí svého nejlepšího přítele Lennieho?"
+    options: ["Protože se na něj rozzlobil kvůli ztrátě práce", "Aby ho z milosrdenství uchránil před krutým lynčováním ze strany Curleyho a ostatních", "Protože ho k tomu donutil majitel ranče", "Byla to nešťastná náhoda při lovu"]
+    answer: 1
+    explanation: "Poté co Lennie omylem zabije Curleyovu ženu, chce ho Curley zlynčovat; George proto Lenniemu naposledy vypráví o jejich vysněné farmě a milosrdně ho sám zastřelí."
+  - q: "Jaký jazyk Steinbeck v novele používá?"
+    options: ["Vznešený knižní jazyk s archaismy", "Jednoduchý a autentický jazyk včetně dialektu a slangu zemědělských dělníků", "Výhradně veršovanou mluvu", "Odborné právnické termíny"]
+    answer: 1
+    explanation: "Autentický, prostý jazyk s dialektem a slangem rančerů dodává příběhu syrovou pravdivost."
+  - q: "Které další slavné romány napsal John Steinbeck?"
+    options: ["Hrozny hněvu, Na plechárně, Pláň Tortilla", "Sbohem, armádo, Komu zvoní hrana", "Zelená míle, Osvícení", "Zločin a trest, Idiot"]
+    answer: 0
+    explanation: "Kromě O myších a lidech patří mezi nejznámější Steinbeckova díla Hrozny hněvu, Na plechárně, Toulavý autobus a Pláň Tortilla."
