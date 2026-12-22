@@ -1,4 +1,4 @@
-# nebrecime.cz
+# nebrecime.hanusvalenta.com
 
 Studijní web pro studenty školy CreativeHill.CZ. Poznámky z maturitních předmětů
 
