@@ -11,11 +11,4 @@ fi
 
 echo "Building nebrecime with $HUGO_BIN..."
 $HUGO_BIN --minify --cleanDestinationDir
-
-# Link out-of-repo mirrored archives on Serveros if present
-if [ -d "$HOME/nebrecime-archiv/cestina" ]; then
-  mkdir -p "$DIR/public/cestina"
-  ln -sfn "$HOME/nebrecime-archiv/cestina" "$DIR/public/cestina/archiv"
-fi
-
 echo "Build complete! Output in $DIR/public"

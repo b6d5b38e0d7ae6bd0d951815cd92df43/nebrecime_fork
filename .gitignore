@@ -14,6 +14,7 @@ Thumbs.db
 # Assets (large binaries tracked separately)
 *.pdf
 !static/vma/VMA-maturitní-otázky-oboru-VMA-pro-rok-2025-2026.pdf
+!static/cestina/**/*.pdf
 
 # Local binaries
 bin/
